@@ -1,0 +1,21 @@
+{
+  "contractVersion": "iqd-native-runtime-manifest-v1",
+  "version": "0.7.54",
+  "targets": {
+    "darwin-arm64": {
+      "url": "https://github.com/iFINITY-Ltd/ifinity-marketplace/releases/download/agentz-native-v0.7.54/agentz-iqd-native-darwin-arm64.tar.gz",
+      "sha256": "8ee537a9de5ec3cba2bd371be157797e07ebd160b42d207fc19d6079b07b4e1f",
+      "bytes": 6413014
+    },
+    "win-x64": {
+      "url": "https://github.com/iFINITY-Ltd/ifinity-marketplace/releases/download/agentz-native-v0.7.54/agentz-iqd-native-win-x64.tar.gz",
+      "sha256": "b0a9f98a196477e51866d8505ab761e205654dffa461d269b87469a9f7430f76",
+      "bytes": 5408625
+    },
+    "win-arm64": {
+      "url": "https://github.com/iFINITY-Ltd/ifinity-marketplace/releases/download/agentz-native-v0.7.54/agentz-iqd-native-win-arm64.tar.gz",
+      "sha256": "beb51868991b2645f1d0f9253b4004219c30b71b3b17c479f1219638386b32c0",
+      "bytes": 5408632
+    }
+  }
+}
