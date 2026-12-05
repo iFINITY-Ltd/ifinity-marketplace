@@ -1,0 +1,3112 @@
+[
+  {
+    "id": "R-01-01",
+    "title": "Understand a member before deciding what to do next",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#understand-a-member-before-deciding-what-to-do-next",
+    "type": "Look up",
+    "for": "Membership team, Member services",
+    "ask": "\"Please give me the full iMIS picture for [member name or ID] before I change anything. I need their membership status, paid-through date, open invoices, recent payments, group or committee roles, event registrations, recent communications, login/access clues, and any duplicate warnings. Finish with the likely reason for their current situation and the safest next step for staff.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "find-possible-duplicate-contacts-and-organisations"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-01-02",
+    "title": "Onboard a new individual member from enquiry to active subscription",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#onboard-a-new-individual-member-from-enquiry-to-active-subscription",
+    "type": "Review then change",
+    "for": "Membership team, Member services",
+    "ask": "\"Please help me onboard [person name/email] as a new [member category]. First check whether they already exist in iMIS or look like a duplicate. Then show me the profile details, membership option, expected price, chapter or group access, and welcome steps you would use. Do not create or update anything until I approve the exact plan.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "find-possible-duplicate-contacts-and-organisations",
+      "see-products-prices-and-billing-cycles-in-the-item-catalogue",
+      "list-groups-committees-chapters-and-group-classes",
+      "create-a-contact",
+      "change-a-contacts-customer-type-such-as-from-non-member-to-member",
+      "add-a-subscription-and-bill-it-on-a-new-or-existing-invoice",
+      "add-a-member-to-a-committee-or-chapter"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ creates a contact, changes a contact's customer type, changes profile details such as statuses, notes, images and salutations, logs activity, or changes the list of activity and interaction types, it asks you to approve it.",
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it.",
+      "Before AgentZ adds, changes or removes group members, creates or deletes groups, repairs committee positions, changes a **Settings > Membership** setting or deletes a prorating schedule, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-01-03",
+    "title": "Renew a member manually and confirm the new paid-through date",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#renew-a-member-manually-and-confirm-the-new-paid-through-date",
+    "type": "Review then change",
+    "for": "Membership team, Finance team",
+    "ask": "\"Please review [member name or ID] for a manual renewal of [membership/subscription] for [term]. Show me their current status, paid-through date, renewal price, open balances, recent payments, and any reason this renewal should not proceed. If everything is clear, prepare the renewal and show the new paid-through date before I confirm.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-what-a-contact-would-pay-for-a-product",
+      "renew-a-contacts-subscription"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": true,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-01-04",
+    "title": "Change a member grade and preview the billing impact",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#change-a-member-grade-and-preview-the-billing-impact",
+    "type": "Review then change",
+    "for": "Membership team, Finance team",
+    "ask": "\"[Member name or ID] wants to move from [current grade] to [new grade] on [effective date]. Please check their current membership, open invoices, payments, eligibility clues, and the price difference. Give me a before-and-after summary and stop before changing the grade or billing.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-what-a-contact-would-pay-for-a-product",
+      "see-invoices-billing-logs-and-prorating-schedules",
+      "change-a-contacts-customer-type-such-as-from-non-member-to-member"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates a contact, changes a contact's customer type, changes profile details such as statuses, notes, images and salutations, logs activity, or changes the list of activity and interaction types, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-01-05",
+    "title": "Reinstate a lapsed member and restore access",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#reinstate-a-lapsed-member-and-restore-access",
+    "type": "Review then change",
+    "for": "Membership team, Member services",
+    "ask": "\"Please review [member name or ID] for reinstatement. Show me why they lapsed, their last paid-through date, outstanding invoices, recent activity, portal/login status, chapter or group access, and any renewal price or reinstatement fee. Prepare the safest reinstatement plan and wait for approval before changing anything.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-contacts-activity-and-interactions",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "see-what-a-contact-would-pay-for-a-product",
+      "reinstate-a-cancelled-subscription"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-01-06",
+    "title": "Cancel or non-renew a member with a clear leaving checklist",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#cancel-or-non-renew-a-member-with-a-clear-leaving-checklist",
+    "type": "Review then change",
+    "for": "Membership team, Finance team",
+    "ask": "\"Please prepare a cancellation or non-renewal checklist for [member name or ID], effective [date]. Check membership status, paid-through date, open invoices, scheduled payments, groups or committees, event registrations, certification links, communications, and portal access. Show me what will remain, what needs staff action, and stop before changing records.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments",
+      "see-a-members-certification-record-and-progress",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "cancel-a-contacts-subscription"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-01-07",
+    "title": "Add a member to a committee or working group",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#add-a-member-to-a-committee-or-working-group",
+    "type": "Review then change",
+    "for": "Membership team, Governance team",
+    "ask": "\"Please review adding [member name or ID] to [committee/group] as [role] from [start date] to [end date if known]. Check that the member is active, whether they are already in the group, any current roles, and any obvious eligibility concerns. Show me the proposed group change before you make it.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-who-is-in-a-group-committee-or-chapter",
+      "add-a-member-to-a-committee-or-chapter"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ adds, changes or removes group members, creates or deletes groups, repairs committee positions, changes a **Settings > Membership** setting or deletes a prorating schedule, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-01-08",
+    "title": "Help a member regain portal access",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#help-a-member-regain-portal-access",
+    "type": "Guided handoff",
+    "for": "Member services, Support team",
+    "ask": "\"[Member name/email] cannot access the member portal. Please check their contact match, membership status, primary email, login account clues, security or access groups, and recent changes that might explain the problem. Tell me what staff can fix in iMIS and what message I should send the member next.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "see-a-users-security-roles",
+      "see-who-changed-a-users-sign-in-account",
+      "see-the-change-history-of-a-record-where-imis-keeps-one-for-its-kind"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-01-09",
+    "title": "Investigate an unusual member account before touching anything",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#investigate-an-unusual-member-account-before-touching-anything",
+    "type": "Look up",
+    "for": "Membership team, Support team",
+    "ask": "\"Please investigate why [member name or ID] looks unusual. Do not change anything. Pull together membership, billing, events, groups, communications, giving, certification, login/access, duplicates, and recent activity. Tell me the most likely explanation, what evidence supports it, and what action should be reviewed by a human.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-a-members-certification-record-and-progress",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "find-possible-duplicate-contacts-and-organisations",
+      "see-a-contacts-activity-and-interactions"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-01-10",
+    "title": "Find non-members who already engage and may be ready to join",
+    "collection": "Membership lifecycle recipes",
+    "link": "/docs/recipes/membership-lifecycle-recipes/#find-non-members-who-already-engage-and-may-be-ready-to-join",
+    "type": "Multi-step plan",
+    "for": "Membership team, Growth team",
+    "ask": "\"Please find people who are not current members but have recently paid, donated, attended events, downloaded resources, or interacted with us. Segment them by strongest join signal, show the evidence behind each group, exclude obvious current members or duplicates, and suggest a practical follow-up message for each segment.\"",
+    "tasks": [
+      "find-prospects-who-already-spend-money-with-you-but-have-not-joined",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows",
+      "find-possible-duplicate-contacts-and-organisations"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-02-01",
+    "title": "Check event readiness before registration opens",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#check-event-readiness-before-registration-opens",
+    "type": "Look up",
+    "for": "Events team, Conference operations",
+    "ask": "\"Please review [event name or code] before we open registration. Check capacity, prices, registration options, dates, sessions, waitlist posture, finance links, confirmation communications, and anything that looks incomplete or inconsistent. Give me a plain-English readiness list with must-fix items first and do not change the event.\"",
+    "tasks": [
+      "list-upcoming-events-with-places-left",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "see-your-settings-events-general-values",
+      "see-gl-accounts-vat-rules-tax-schedules-price-sheets-and-payment-terms",
+      "see-an-event-or-product-template",
+      "see-notification-sets-messages-and-communication-types"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-02-02",
+    "title": "Run the registration desk during a live event",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#run-the-registration-desk-during-a-live-event",
+    "type": "Review then change",
+    "for": "Events team, Front desk staff",
+    "ask": "\"We are running [event name] today. Please help the registration desk check [attendee name/email]. Show their registration status, payment status, badge or session notes, and whether they can be checked in or need staff review. If they are a walk-in, prepare the registration options and price before anything is added.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-the-answers-registrants-gave-to-an-events-questions",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "record-attendance-and-credits-for-an-event-session",
+      "register-a-contact-for-an-event"
+    ],
+    "kinds": [
+      "Read",
+      "Update",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ registers, cancels or refunds attendees, or changes attendee details, it shows you a preview of the change and any charge, and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-02-03",
+    "title": "Handle a waitlist request and explain the next step",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#handle-a-waitlist-request-and-explain-the-next-step",
+    "type": "Review then change",
+    "for": "Events team, Member services",
+    "ask": "\"[Person name/email] wants to attend [event name], but capacity may be full. Please check availability, existing registration, waitlist position if any, payment rules, and communication history. Tell me whether to register, waitlist, or advise them differently, and stop before changing their status.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "list-upcoming-events-with-places-left",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "list-who-is-registered-for-an-event",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "register-a-contact-for-an-event",
+      "ask-imis-to-put-a-contact-on-an-events-waiting-list"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ registers, cancels or refunds attendees, or changes attendee details, it shows you a preview of the change and any charge, and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-02-04",
+    "title": "Check in an attendee and note CPD attendance",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#check-in-an-attendee-and-note-cpd-attendance",
+    "type": "Review then change",
+    "for": "Events team, CPD administrator",
+    "ask": "\"Please check [attendee name/email] into [event or session] and prepare the attendance evidence needed for CPD credit. First confirm their registration, payment/eligibility, session attendance requirement, and whether they are enrolled in the relevant CPD programme. Show me the result before writing attendance or credit records.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "see-a-members-certification-record-and-progress",
+      "record-attendance-and-credits-for-an-event-session"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ registers, cancels or refunds attendees, or changes attendee details, it shows you a preview of the change and any charge, and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-02-05",
+    "title": "Cancel a registration and apply the correct cancellation handling",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#cancel-a-registration-and-apply-the-correct-cancellation-handling",
+    "type": "Review then change",
+    "for": "Events team, Finance team",
+    "ask": "\"Please prepare cancellation for [attendee name/email] on [event name]. Check the registration, payment status, cancellation deadline, fee policy, open invoice or refund position, and any session or waitlist impact. Show me the financial and roster effect before changing anything.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "list-who-is-registered-for-an-event",
+      "cancel-an-event-registration",
+      "refund-a-cancelled-paid-event-registration"
+    ],
+    "kinds": [
+      "Read",
+      "Update",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ registers, cancels or refunds attendees, or changes attendee details, it shows you a preview of the change and any charge, and asks you to approve it.",
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-02-06",
+    "title": "Find event attendees with unpaid balances",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#find-event-attendees-with-unpaid-balances",
+    "type": "Multi-step plan",
+    "for": "Events team, Finance team",
+    "ask": "\"For [event name], please list registered attendees with unpaid or partly paid balances. Separate confirmed attendees, pending registrations, cancelled attendees, and organisations paying on behalf of others. Show invoice numbers, amounts, due dates, and a suggested follow-up order. Do not take payments or send reminders yet.\"",
+    "tasks": [
+      "list-who-is-registered-for-an-event",
+      "reconcile-an-events-registrations-invoices-and-balances",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "see-a-contacts-relationships-and-organisation-links"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-02-07",
+    "title": "Transfer a registration to another event or session",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#transfer-a-registration-to-another-event-or-session",
+    "type": "Review then change",
+    "for": "Events team, Member services",
+    "ask": "\"[Attendee name/email] needs to move from [current event/session] to [new event/session]. Please compare availability, price difference, payment status, cancellation or transfer rules, and any CPD or session consequences. Give me the transfer plan and wait for approval before changing the registration.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "list-upcoming-events-with-places-left",
+      "see-a-members-certification-record-and-progress",
+      "hand-a-registration-to-another-person-or-move-it-to-another-event",
+      "book-optional-sessions-for-someone-already-registered"
+    ],
+    "kinds": [
+      "Read",
+      "Update",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ registers, cancels or refunds attendees, or changes attendee details, it shows you a preview of the change and any charge, and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-02-08",
+    "title": "Prepare session logistics for rooms, AV, and staff",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#prepare-session-logistics-for-rooms-av-and-staff",
+    "type": "Guided handoff",
+    "for": "Events team, Operations team",
+    "ask": "\"Please prepare the logistics view for [event name]. Pull sessions, speakers, expected attendance, room assignments if present, AV or accessibility notes, and staff responsibilities. Flag missing room or staff assignments and produce a handoff list the operations team can use.\"",
+    "tasks": [
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "list-who-is-registered-for-an-event",
+      "see-an-events-rooms-equipment-and-staff-resources",
+      "see-the-answers-registrants-gave-to-an-events-questions"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-02-09",
+    "title": "Build an event operations dashboard and attendee roster",
+    "collection": "Events and conferences recipes",
+    "link": "/docs/recipes/events-and-conferences-recipes/#build-an-event-operations-dashboard-and-attendee-roster",
+    "type": "Multi-step plan",
+    "for": "Events team, Leadership team",
+    "ask": "\"Please build a working operations view for [event name]: registrations by status, capacity, waitlist, unpaid balances, attendance/check-in status if available, key sessions, and a clean attendee roster. Show me the sources and layout first, then create the reusable report or dashboard only after approval.\"",
+    "tasks": [
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "list-who-is-registered-for-an-event",
+      "reconcile-an-events-registrations-invoices-and-balances",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "build-a-set-of-dashboard-pages-from-your-queries-and-charts",
+      "publish-a-dashboard-and-check-that-each-page-displays"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Run"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-03-01",
+    "title": "Review a major donor before a stewardship call",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#review-a-major-donor-before-a-stewardship-call",
+    "type": "Look up",
+    "for": "Fundraising team, Leadership team",
+    "ask": "\"Please prepare a stewardship brief for [donor name or organisation]. Include giving history, pledges, recent payments, soft credits, tribute gifts, event attendance, membership relationship, communications, outstanding balances if relevant, and any data-quality concerns. Finish with three thoughtful talking points and do not change anything.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "find-possible-duplicate-contacts-and-organisations"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-03-02",
+    "title": "Record a one-off gift with campaign, recognition, and tribute details",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#record-a-one-off-gift-with-campaign-recognition-and-tribute-details",
+    "type": "Review then change",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"Please prepare a gift entry for [donor name/ID]: amount [amount], payment method [method], campaign or appeal [code/name], source [source], recognition or soft credit [details], and tribute [if any]. First check for the right donor record, duplicate gift risk, open pledge links, and receipt requirements. Show me the gift summary before recording it.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "list-campaigns-appeals-source-codes-and-solicitations",
+      "see-premiums-premium-sets-tribute-types-and-the-gift-adjustment-log",
+      "record-and-post-a-cash-gift-with-a-soft-credit-or-tribute"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ records gifts, receipts or acknowledgements, or makes any other change to a donor's financial records, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-03-03",
+    "title": "Set up a pledge and payment schedule",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#set-up-a-pledge-and-payment-schedule",
+    "type": "Review then change",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"Please prepare a pledge for [donor name/ID] for [total amount] toward [campaign/fund], starting [date], paid [frequency] over [number of installments]. Check the donor record, existing pledges, payment method notes, recognition preferences, and receipt expectations. Show the schedule and first payment due before creating anything.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "list-campaigns-appeals-source-codes-and-solicitations",
+      "set-up-a-pledge-that-is-paid-in-instalments",
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ creates or reprices an order or changes a shopping cart, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-03-04",
+    "title": "Apply a payment to an existing pledge",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#apply-a-payment-to-an-existing-pledge",
+    "type": "Review then change",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"[Donor name/ID] has made a pledge payment of [amount] on [date] by [method]. Please find the matching pledge, confirm the next installment due, check whether this is exact, partial, early, or duplicate, and show the updated pledge balance before recording the payment.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments",
+      "find-a-payment-and-see-who-changed-it",
+      "pay-a-pledge-instalment-by-cash-or-cheque"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-03-05",
+    "title": "Check whether a gift receipt or acknowledgement has gone out",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#check-whether-a-gift-receipt-or-acknowledgement-has-gone-out",
+    "type": "Look up",
+    "for": "Fundraising team, Support team",
+    "ask": "\"Please check receipt and acknowledgement status for [gift ID/donor/amount/date]. Confirm the donor, gift details, receipt number if present, communication or email history, delivery status clues, and whether anything needs to be resent or corrected. Do not issue or resend anything yet.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-a-gift-receipt",
+      "check-whether-imis-sent-an-emailed-gift-receipt",
+      "see-a-contacts-communication-preferences-and-communications-received"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-03-06",
+    "title": "Prepare a card gift through the approved payment flow",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#prepare-a-card-gift-through-the-approved-payment-flow",
+    "type": "Guided handoff",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"Please help me prepare a one-time card gift for [donor name/ID] of [amount] to [campaign/fund]. Check the donor, campaign, receipt needs, and whether the approved card-payment route is available. Guide me to the safe payment step and do not ask for or store card details in the chat.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "list-campaigns-appeals-source-codes-and-solicitations",
+      "check-your-site-is-ready-for-pay-central-card-payments-on-a-web-page",
+      "take-a-one-off-card-donation-through-pay-central",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-03-07",
+    "title": "Set up an appeal or campaign tracking structure",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#set-up-an-appeal-or-campaign-tracking-structure",
+    "type": "Review then change",
+    "for": "Fundraising team, Communications team",
+    "ask": "\"We are launching [appeal/campaign name]. Please review existing campaigns, appeals, funds, and source codes so we do not duplicate anything. Then propose the campaign/source-code setup for [audiences/channels], explain how gifts will be tracked, and wait for approval before creating or changing records.\"",
+    "tasks": [
+      "list-campaigns-appeals-source-codes-and-solicitations",
+      "see-products-prices-and-billing-cycles-in-the-item-catalogue",
+      "create-a-campaign-appeal-source-code-or-solicitation"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ changes campaign, appeal or premium setup, or deletes a receipt, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-03-08",
+    "title": "Capture Gift Aid evidence and preview claim readiness",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#capture-gift-aid-evidence-and-preview-claim-readiness",
+    "type": "Review then change",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"Please review Gift Aid readiness for [donor name/ID] and [gift or date range]. Check whether there is a valid declaration, donor address and taxpayer details where relevant, eligible gifts, excluded gifts, and anything that would block a claim. If a declaration needs recording, tell me what to record in iMIS.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "check-whether-a-donor-has-a-gift-aid-declaration",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "estimate-a-tax-years-gift-aid-claim-and-list-its-gifts"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-03-09",
+    "title": "Check recurring donation or Direct Debit setup",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#check-recurring-donation-or-direct-debit-setup",
+    "type": "Look up",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"Please check recurring giving setup for [donor name/ID]. Show active recurring donations, scheduled amounts and dates, payment method or Direct Debit posture, recent failed or missed collections, related gifts, and any staff action needed. Do not change the schedule yet.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "check-that-a-donors-recurring-donation-sign-up-went-through",
+      "see-a-contacts-automatic-payments-and-collection-messages",
+      "check-a-contacts-uk-direct-debit-set-up",
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments",
+      "see-automatic-payment-batch-logs"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-03-10",
+    "title": "Find lapsed donors for a thoughtful re-engagement appeal",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#find-lapsed-donors-for-a-thoughtful-re-engagement-appeal",
+    "type": "Multi-step plan",
+    "for": "Fundraising team, Communications team",
+    "ask": "\"Please build a lapsed-donor view for [date range]: donors who gave last year but not this year, donors who gave in previous years but not recently, and donors with recent non-giving engagement. Exclude deceased, opted-out, or inappropriate contacts. Show the segments, evidence, and suggested appeal angle before any export or send.\"",
+    "tasks": [
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows",
+      "find-possible-duplicate-contacts-and-organisations"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-03-11",
+    "title": "Correct a gift date and prepare the receipt follow-up",
+    "collection": "Fundraising and giving recipes",
+    "link": "/docs/recipes/fundraising-and-giving-recipes/#correct-a-gift-date-and-prepare-the-receipt-follow-up",
+    "type": "Review then change",
+    "for": "Fundraising team, Finance team",
+    "ask": "\"Gift [gift ID or donor/amount/date] appears to have the wrong gift date. Please check the donor, original gift, receipt status, campaign/source coding, accounting period concerns, and whether a corrected receipt is needed. Show the correction plan and risks before updating the date.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-a-gift-receipt",
+      "see-your-settings-finance-general-values",
+      "change-the-date-of-a-receipted-gift"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ records gifts, receipts or acknowledgements, or makes any other change to a donor's financial records, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-04-01",
+    "title": "Review the certification programme catalogue",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#review-the-certification-programme-catalogue",
+    "type": "Look up",
+    "for": "CPD administrator, Education team",
+    "ask": "\"Please show me the current certification and CPD programmes in iMIS, with their main components, enrolment posture, credit or experience requirements where visible, expiry rules, and anything that looks incomplete. I only need a readable catalogue summary, not a data dump.\"",
+    "tasks": [
+      "list-and-search-your-certification-programmes",
+      "see-certification-components-groups-locations-and-unit-types",
+      "see-your-certification-settings-such-as-grace-periods"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-04-02",
+    "title": "Enrol a member in a certification programme",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#enrol-a-member-in-a-certification-programme",
+    "type": "Review then change",
+    "for": "CPD administrator, Member services",
+    "ask": "\"Please prepare enrolment for [member name/ID] into [certification programme]. Check their membership status, existing enrolments, eligibility clues, previous credits, fees or invoices if relevant, and the correct start date. Show me the enrolment summary and any risks before creating it.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "list-and-search-your-certification-programmes",
+      "see-a-members-certification-record-and-progress",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "enrol-a-member-in-a-certification-programme"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ enrols members or changes certification setup, including unit types, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-04-03",
+    "title": "Add CPD or experience units for a member",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#add-cpd-or-experience-units-for-a-member",
+    "type": "Review then change",
+    "for": "CPD administrator, Education team",
+    "ask": "\"Please prepare CPD credit for [member name/ID]: [number] units for [activity/course] on [date], under [programme/component]. First check their enrolment, existing transcript entries, duplicate credit risk, expiry period, and any evidence needed. Show the transcript effect before recording the units.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-members-certification-record-and-progress",
+      "see-certification-components-groups-locations-and-unit-types",
+      "see-your-certification-settings-such-as-grace-periods"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-04-04",
+    "title": "Check a member progress toward a credential",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#check-a-member-progress-toward-a-credential",
+    "type": "Look up",
+    "for": "CPD administrator, Member services",
+    "ask": "\"Please check [member name/ID] progress toward [credential/programme]. Show enrolment status, required components, completed credits or milestones, missing items, expiry or renewal dates, and any transcript entries that need staff review. Finish with the plain-English answer I can give the member.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-members-certification-record-and-progress",
+      "see-certification-components-groups-locations-and-unit-types",
+      "see-your-certification-settings-such-as-grace-periods"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-04-05",
+    "title": "Find members whose certification expires soon",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#find-members-whose-certification-expires-soon",
+    "type": "Multi-step plan",
+    "for": "CPD administrator, Communications team",
+    "ask": "\"Please find members whose [certification/programme] expires between [start date] and [end date]. Group them by renewal urgency, missing requirements, communication preference, and any recent renewal activity. Prepare the review list and suggested reminder wording, but do not send anything.\"",
+    "tasks": [
+      "list-and-search-your-certification-programmes",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows",
+      "see-a-members-certification-record-and-progress",
+      "see-a-contacts-communication-preferences-and-communications-received"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-04-06",
+    "title": "Credit event attendance toward a CPD programme",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#credit-event-attendance-toward-a-cpd-programme",
+    "type": "Look up",
+    "for": "CPD administrator, Events team",
+    "ask": "\"We have finished [event/session]. Please find attendees marked as attended, check which are enrolled in [CPD programme], and prepare a list of who should receive [number] CPD units for [activity/component]. Show me eligible people, exceptions, duplicates, and missing enrolments as a credit list I can review.\"",
+    "tasks": [
+      "list-who-is-registered-for-an-event",
+      "see-a-members-certification-record-and-progress"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-04-07",
+    "title": "Review or update a certification programme component",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#review-or-update-a-certification-programme-component",
+    "type": "Guided handoff",
+    "for": "CPD administrator, System administrator",
+    "ask": "\"Please review [certification programme/component] setup. Show current requirements, dates, credit values, statuses, and dependencies you can see. If [specific change] is appropriate, prepare the change plan, risks, affected members, and the native iMIS steps staff should confirm before updating setup.\"",
+    "tasks": [
+      "list-and-search-your-certification-programmes",
+      "see-certification-components-groups-locations-and-unit-types",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows",
+      "change-a-certification-programme-component-group-location-or-unit-type"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first.",
+      "Before AgentZ enrols members or changes certification setup, including unit types, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-04-08",
+    "title": "Report which certification members are on track or at risk",
+    "collection": "Certification and CPD recipes",
+    "link": "/docs/recipes/certification-and-cpd-recipes/#report-which-certification-members-are-on-track-or-at-risk",
+    "type": "Multi-step plan",
+    "for": "CPD administrator, Leadership team",
+    "ask": "\"Please prepare a progress report for [certification programme/cohort]. Show enrolled members, completed requirements, missing requirements, upcoming expiries, inactive or lapsed members, and people at risk. Group the results into on track, needs reminder, needs staff review, and likely ineligible. Explain the source for each category.\"",
+    "tasks": [
+      "list-and-search-your-certification-programmes",
+      "see-certification-components-groups-locations-and-unit-types",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows",
+      "create-a-formatted-report-from-a-description-of-its-layout"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first.",
+      "Before AgentZ creates, replaces or deletes a report or any of its parts, it shows you a preview of what it will write and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-05-01",
+    "title": "Review communications setup before making changes",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#review-communications-setup-before-making-changes",
+    "type": "Look up",
+    "for": "Communications team, System administrator",
+    "ask": "\"Please inspect the communications setup for [area/campaign/template]. Show templates, notification sets, recent sends or tests, source codes if relevant, audience clues, and anything that looks incomplete. I want a readiness summary only; do not update templates or send messages.\"",
+    "tasks": [
+      "see-your-communications-setup-templates-messages-and-notification-sets",
+      "find-an-email-template-and-see-who-it-sends-to",
+      "see-notification-sets-messages-and-communication-types",
+      "list-campaigns-appeals-source-codes-and-solicitations"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-05-02",
+    "title": "Draft and preview a templated email for one test recipient",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#draft-and-preview-a-templated-email-for-one-test-recipient",
+    "type": "Guided handoff",
+    "for": "Communications team, Membership team",
+    "ask": "\"Please draft a [message type] email for [test recipient] about [topic]. Use the organisation tone, include the right merge-field placeholders, and check the recipient context so the wording is appropriate. Show me the subject, preview text, body, and any merge or audience warnings. Do not send it.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-your-design-set-and-where-each-setting-came-from",
+      "preview-who-a-communication-goes-to-and-how-it-looks"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-05-03",
+    "title": "Review a member communication history",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#review-a-member-communication-history",
+    "type": "Look up",
+    "for": "Member services, Communications team",
+    "ask": "\"Please review communication history for [member name/ID] about [topic or date range]. Show recent emails, notices, campaign touches, receipts or acknowledgements if relevant, delivery clues, and any gaps that explain why they may not have received something. Do not resend anything yet.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-a-contacts-activity-and-interactions",
+      "see-orders-and-order-stage-notification-logs",
+      "check-whether-imis-sent-an-emailed-gift-receipt"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-05-04",
+    "title": "Create a branded email scaffold for a new template",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#create-a-branded-email-scaffold-for-a-new-template",
+    "type": "Guided handoff",
+    "for": "Communications team, Digital team",
+    "ask": "\"Please create a branded email scaffold for [message type] using our AgentZ design system. Include subject ideas, preview text, header, body sections, call-to-action, footer notes, and merge-field placeholders for [audience]. Show the design and copy for review; do not update iMIS yet.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "see-your-communications-setup-templates-messages-and-notification-sets",
+      "create-an-email-template-including-one-that-lists-query-results"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes or removes a template, notification set, message or communication type, or changes a recipient list or someone's communication preferences, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-05-05",
+    "title": "Update an email template after review",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#update-an-email-template-after-review",
+    "type": "Review then change",
+    "for": "Communications team, System administrator",
+    "ask": "\"Please prepare an update to [template name]. First show me the current template summary, where it is used, and any recent send or notification clues. Then apply this approved copy/design [paste or describe change] only after I confirm. Read back the updated template summary after the change.\"",
+    "tasks": [
+      "find-an-email-template-and-see-who-it-sends-to",
+      "list-process-automation-tasks-and-their-settings",
+      "read-a-tasks-logs-and-explain-why-it-failed",
+      "change-an-email-templates-subject-wording-sender-or-recipients"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes or removes a template, notification set, message or communication type, or changes a recipient list or someone's communication preferences, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-05-06",
+    "title": "Check whether an automated notification is ready",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#check-whether-an-automated-notification-is-ready",
+    "type": "Look up",
+    "for": "Communications team, System administrator",
+    "ask": "\"Please check readiness for [notification/process name]. Show trigger purpose, linked template, audience or recipient rule, recent activity if visible, missing setup, and what staff should test before enabling or trusting it. Do not send or enable anything.\"",
+    "tasks": [
+      "list-process-automation-tasks-and-their-settings",
+      "find-an-email-template-and-see-who-it-sends-to",
+      "see-notification-sets-messages-and-communication-types",
+      "find-tasks-that-have-a-trigger-on-but-never-run",
+      "read-a-tasks-logs-and-explain-why-it-failed"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-05-07",
+    "title": "Prepare campaign, appeal, and source-code tracking for outreach",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#prepare-campaign-appeal-and-source-code-tracking-for-outreach",
+    "type": "Review then change",
+    "for": "Communications team, Fundraising team",
+    "ask": "\"We are planning [outreach campaign]. Please review existing campaigns, appeals, source codes, and audience segments. Propose the cleanest tracking setup for [channels/audiences], explain how responses or gifts will be attributed, and wait for approval before creating records.\"",
+    "tasks": [
+      "list-campaigns-appeals-source-codes-and-solicitations",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "create-a-campaign-appeal-source-code-or-solicitation"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ changes campaign, appeal or premium setup, or deletes a receipt, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-05-08",
+    "title": "Audit renewal or acknowledgement next actions",
+    "collection": "Communications and engagement recipes",
+    "link": "/docs/recipes/communications-and-engagement-recipes/#audit-renewal-or-acknowledgement-next-actions",
+    "type": "Multi-step plan",
+    "for": "Communications team, Membership team, Fundraising team",
+    "ask": "\"Please audit next-action communications for [renewals/acknowledgements] during [date range]. Find people who appear to need a reminder, thank-you, receipt, or staff follow-up; separate them by reason; exclude people who should not be contacted; and draft the next message for each segment without sending.\"",
+    "tasks": [
+      "run-a-saved-query-and-see-its-rows",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "check-whether-imis-sent-an-emailed-gift-receipt",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "preview-who-a-communication-goes-to-and-how-it-looks"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-06-01",
+    "title": "Take a staff-assisted payment on an open invoice",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#take-a-staff-assisted-payment-on-an-open-invoice",
+    "type": "Guided handoff",
+    "for": "Finance team, Member services",
+    "ask": "\"Please help me take payment for [member/customer] invoice [invoice number]. Show the invoice, balance due, payer, related order or membership/event, payment options, and any credits or disputes. Prepare the payment step for [cash/cheque/card] and stop before recording or processing it.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "look-up-an-order-by-its-order-number",
+      "list-payment-methods-and-payment-method-sets",
+      "check-your-site-is-ready-for-pay-central-card-payments-on-a-web-page",
+      "pay-an-open-invoice-by-cash-or-cheque",
+      "pay-an-open-invoice-by-card-through-pay-central"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-06-02",
+    "title": "Prepare a secure card payment for an invoice",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#prepare-a-secure-card-payment-for-an-invoice",
+    "type": "Guided handoff",
+    "for": "Finance team, Member services",
+    "ask": "\"[Member/customer] wants to pay invoice [invoice number] by card. Please confirm the balance, payer, invoice purpose, and whether the secure card-payment route is available. Guide me to the approved payment step and then help verify the payment result. Do not collect card details in the prompt.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "check-your-site-is-ready-for-pay-central-card-payments-on-a-web-page",
+      "pay-an-open-invoice-by-card-through-pay-central",
+      "find-a-payment-and-see-who-changed-it"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": true,
+    "approvals": [
+      "Before any payment, credit applied to an invoice, refund, reversal, return, subscription change or automatic payment run, AgentZ shows you a preview of the amounts and records involved and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-06-03",
+    "title": "Prepare a refund or credit for an overpayment or returned order",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#prepare-a-refund-or-credit-for-an-overpayment-or-returned-order",
+    "type": "Review then change",
+    "for": "Finance team, Member services",
+    "ask": "\"Please review [order/invoice/payment] for a possible refund or credit of [amount]. Show the original charge, payments, balance, related membership/event/product, cancellation or refund policy, and accounting-period concerns. Recommend the safest handling and stop before changing finance records.\"",
+    "tasks": [
+      "look-up-an-order-by-its-order-number",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "find-a-payment-and-see-who-changed-it",
+      "see-an-events-details-sessions-prices-and-cancellation-fee",
+      "see-your-settings-finance-general-values"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-06-04",
+    "title": "Set up or troubleshoot AutoPay for a member",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#set-up-or-troubleshoot-autopay-for-a-member",
+    "type": "Guided handoff",
+    "for": "Finance team, Membership team",
+    "ask": "\"Please review AutoPay for [member name/ID]. Show whether they have an active payment schedule, linked invoices or membership billing, next collection date, recent failures, payment method posture, and any missing setup. If a setup or correction is needed, prepare the steps and stop for approval.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-automatic-payments-and-collection-messages",
+      "see-automatic-payment-accounts-and-instructions",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments",
+      "set-up-an-automatic-payment-for-a-contact",
+      "change-a-contacts-automatic-payment"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ sets up, changes, cancels or deletes a contact's automatic payment, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-06-05",
+    "title": "Diagnose why an AutoPay collection did not run as expected",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#diagnose-why-an-autopay-collection-did-not-run-as-expected",
+    "type": "Look up",
+    "for": "Finance team",
+    "ask": "\"Please investigate why AutoPay did not collect for [member/cohort/run/date]. Check schedules, due invoices, payment method posture, failed attempts, exclusions, balances, and any task or processor clues. Give me the likely reason and who needs staff follow-up. Do not retry collections yet.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-automatic-payments-and-collection-messages",
+      "see-automatic-payment-accounts-and-instructions",
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-automatic-payment-batch-logs",
+      "read-a-tasks-logs-and-explain-why-it-failed"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-06-06",
+    "title": "Review upcoming scheduled payments",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#review-upcoming-scheduled-payments",
+    "type": "Multi-step plan",
+    "for": "Finance team, Membership team",
+    "ask": "\"Please review scheduled payments due between [start date] and [end date]. Group by membership billing, event, donation, or other reason; show expected amount, due date, payment posture, and accounts needing staff attention. Flag high-risk failures before the collection date.\"",
+    "tasks": [
+      "list-scheduled-payments-for-pledges-subscriptions-and-instalments",
+      "see-automatic-payment-accounts-and-instructions",
+      "see-a-contacts-automatic-payments-and-collection-messages",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-06-07",
+    "title": "Investigate a billing dispute with evidence",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#investigate-a-billing-dispute-with-evidence",
+    "type": "Look up",
+    "for": "Finance team, Member services",
+    "ask": "\"[Member/customer] disputes [charge/invoice/payment]. Please reconstruct what was charged, when, why, what was paid, what remains open, and which membership, event, product, or donation caused it. Include invoice/order/payment references and a plain-English explanation for staff.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-invoices-billing-logs-and-prorating-schedules",
+      "look-up-an-order-by-its-order-number",
+      "find-a-payment-and-see-who-changed-it",
+      "see-a-contacts-event-registration-and-the-invoice-to-quote",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-06-08",
+    "title": "Prepare an outstanding-balance or aged-debt report",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#prepare-an-outstanding-balance-or-aged-debt-report",
+    "type": "Multi-step plan",
+    "for": "Finance team, Leadership team",
+    "ask": "\"Please prepare an outstanding-balance report as of [date]. Group balances by age, customer type, membership/event/product source, responsible team, and high-value accounts. Exclude or flag disputed, cancelled, or written-off items. Show the rules and sample rows before creating any reusable report.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "run-a-saved-query-and-see-its-rows",
+      "build-a-new-iqa-query-from-a-description"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-06-09",
+    "title": "Add a product with member and non-member pricing",
+    "collection": "Finance, billing and commerce recipes",
+    "link": "/docs/recipes/finance-billing-and-commerce-recipes/#add-a-product-with-member-and-non-member-pricing",
+    "type": "Guided handoff",
+    "for": "Finance team, Commerce administrator",
+    "ask": "\"Please help set up [product/item name] with [member price] and [non-member price], available from [date]. First review similar items, categories, tax/VAT posture, income account or finance coding, visibility, and fulfilment notes. Prepare the product setup checklist and stop before creating or updating the item.\"",
+    "tasks": [
+      "see-products-prices-and-billing-cycles-in-the-item-catalogue",
+      "see-gl-accounts-vat-rules-tax-schedules-price-sheets-and-payment-terms",
+      "see-delivery-methods-freight-rates-order-types-and-promotions"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-07-01",
+    "title": "Turn a plain-English question into a reusable iMIS report",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#turn-a-plain-english-question-into-a-reusable-imis-report",
+    "type": "Review then change",
+    "for": "Reporting team, Department leads",
+    "ask": "\"Please answer this question from iMIS data: [plain-English question]. First tell me which records and fields you would use, what filters are needed, and any limitations. Then run a small sample check. Only create a saved iMIS report after I approve the design and name.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "run-a-saved-query-and-see-its-rows",
+      "build-a-new-iqa-query-from-a-description"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-07-02",
+    "title": "Run and explain an existing saved report",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#run-and-explain-an-existing-saved-report",
+    "type": "Look up",
+    "for": "Any staff team, Reporting team",
+    "ask": "\"Please run or inspect the saved iMIS query/report [name or path]. Explain what it returns, what filters or prompts it uses, when it was last useful if visible, and summarise the results for [audience]. Do not change the saved report.\"",
+    "tasks": [
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "see-how-an-existing-query-is-built-in-plain-terms",
+      "run-a-saved-query-and-see-its-rows",
+      "list-your-reporting-services-reports-and-see-how-one-is-built",
+      "run-a-staff-only-report-in-the-imis-browser"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-07-03",
+    "title": "Create a prompted report staff can reuse",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#create-a-prompted-report-staff-can-reuse",
+    "type": "Review then change",
+    "for": "Reporting team, Operations team",
+    "ask": "\"Please design a reusable report for [question] where staff can enter [runtime prompt, such as date range, event, member type, or programme]. Show the source, filters, prompt choices, sample output, and folder/name. Wait for approval before creating it.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "see-the-saved-iqa-prompt-definitions-and-who-changed-them",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-07-04",
+    "title": "Build a metric page with chart and report detail",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#build-a-metric-page-with-chart-and-report-detail",
+    "type": "Multi-step plan",
+    "for": "Reporting team, Digital team",
+    "ask": "\"Please design a page for [metric] that shows a chart, headline number, supporting table, source explanation, and date range controls if appropriate. Use existing iMIS data where possible. Show the query and layout plan first, then create any report or page assets only after approval.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "plan-the-query-and-iparts-behind-a-page-that-shows-query-results",
+      "build-a-new-iqa-query-from-a-description",
+      "create-a-content-page-or-content-folder",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-07-05",
+    "title": "Prepare a formal report brief backed by iMIS data",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#prepare-a-formal-report-brief-backed-by-imis-data",
+    "type": "Guided handoff",
+    "for": "Reporting team, Finance team",
+    "ask": "\"Please prepare a formal report brief for [report purpose]. Identify the iMIS data source, filters, columns, grouping, totals, prompts, and sample rows. If this needs a formal report builder or a native iMIS reporting area, give the staff handoff in plain language and include the verified source query.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "run-a-saved-query-and-see-its-rows",
+      "list-your-reporting-services-reports-and-see-how-one-is-built"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-07-06",
+    "title": "Assemble a staff operations dashboard",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#assemble-a-staff-operations-dashboard",
+    "type": "Multi-step plan",
+    "for": "Operations team, Leadership team",
+    "ask": "\"Please design a staff operations dashboard for [team or process]. Include KPI tiles, exception lists, recent activity, links to the underlying records, and a short explanation of each metric. Start with a design and source plan; create dashboard assets only after I approve.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "build-a-new-iqa-query-from-a-description",
+      "build-a-set-of-dashboard-pages-from-your-queries-and-charts",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-07-07",
+    "title": "Prepare a board KPI pack from several teams",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#prepare-a-board-kpi-pack-from-several-teams",
+    "type": "Multi-step plan",
+    "for": "Leadership team, Reporting team",
+    "ask": "\"Please prepare a board KPI pack for [period]. Cover membership, renewals, events, income, fundraising, certification, engagement, and any agreed strategic measures. For each KPI, show source, definition, trend, caveat, and a plain-English interpretation. Do not create or publish anything until the metric definitions are approved.\"",
+    "tasks": [
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "run-a-saved-query-and-see-its-rows",
+      "see-the-engagement-score-models-set-up-in-imis",
+      "build-a-new-iqa-query-from-a-description"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-07-08",
+    "title": "Export a reviewed cohort for another system or mailing",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#export-a-reviewed-cohort-for-another-system-or-mailing",
+    "type": "Review then change",
+    "for": "Reporting team, Communications team",
+    "ask": "\"Please build a cohort for [purpose] using [criteria]. Show the inclusion and exclusion rules, counts, sample records, required columns, communication preferences, and data-quality warnings. Wait for approval before creating a saved query or export file.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "run-a-saved-query-and-see-its-rows",
+      "find-possible-duplicate-contacts-and-organisations",
+      "build-a-new-iqa-query-from-a-description",
+      "save-every-row-of-a-query-as-a-csv-file-on-your-computer"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-07-09",
+    "title": "Combine membership, giving, and event attendance in one report",
+    "collection": "Reporting, analytics and dashboards recipes",
+    "link": "/docs/recipes/reporting-analytics-and-dashboards-recipes/#combine-membership-giving-and-event-attendance-in-one-report",
+    "type": "Multi-step plan",
+    "for": "Leadership team, Membership team, Fundraising team",
+    "ask": "\"Please design a cross-domain report showing [target cohort] with membership status, recent giving, event attendance, engagement indicators, and key contact details. Explain how records will be matched, what counts as recent, and where data may be missing. Show sample results before creating anything saved.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "see-the-engagement-score-models-set-up-in-imis",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-08-01",
+    "title": "Create a new content page with a branded introduction",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#create-a-new-content-page-with-a-branded-introduction",
+    "type": "Review then change",
+    "for": "Digital team, Communications team",
+    "ask": "\"Please prepare a new iMIS page for [page purpose] under [site/folder]. Use our brand style for the intro content, include the key message, call to action, and owner notes. First show the page title, URL, location, content draft, and publish checklist. Wait for approval before creating anything.\"",
+    "tasks": [
+      "browse-your-content-folders-and-pages",
+      "see-your-design-set-and-where-each-setting-came-from",
+      "turn-a-pattern-from-your-brands-examples-into-page-markup",
+      "create-a-content-page-or-content-folder",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-08-02",
+    "title": "Place a members-only resource list on a portal page",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#place-a-members-only-resource-list-on-a-portal-page",
+    "type": "Guided handoff",
+    "for": "Digital team, Membership team",
+    "ask": "\"Please plan a members-only resource list for [page] showing [resources/query]. Check the existing page, audience permissions, query source, columns, empty-state wording, and member-only access. Show the plan and any iMIS Staff placement steps before changing the page.\"",
+    "tasks": [
+      "see-the-iparts-on-a-page-and-their-settings",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "see-how-an-existing-query-is-built-in-plain-terms",
+      "plan-the-query-and-iparts-behind-a-page-that-shows-query-results",
+      "get-the-steps-to-check-who-can-open-a-protected-page",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-08-03",
+    "title": "Build a member self-service dashboard page set",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#build-a-member-self-service-dashboard-page-set",
+    "type": "Multi-step plan",
+    "for": "Digital team, Membership team",
+    "ask": "\"Please design a member self-service dashboard for [audience]. Include membership status, outstanding balances, upcoming events, CPD progress if relevant, useful links, and support messages. Show data sources, permissions, layout, and page plan before creating reports or content.\"",
+    "tasks": [
+      "plan-the-parts-of-a-new-microsite-or-member-portal",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "build-a-member-portal-microsite-or-campaign-pages-in-one-go",
+      "change-who-can-open-a-page-staff-signed-in-users-everyone-or-one-group",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first.",
+      "Before AgentZ restores a backup over existing content, replaces a layout, a file or a page's content, changes who can open a page, recycles a page or folder, deletes an uploaded file, installs or uninstalls a custom iPart, or imports a page, a page layout or a custom iPart, it shows you a preview of the change and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-08-04",
+    "title": "Place a custom data-entry panel on a member profile page",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#place-a-custom-data-entry-panel-on-a-member-profile-page",
+    "type": "Guided handoff",
+    "for": "Digital team, System administrator",
+    "ask": "\"Please plan placing [custom panel/form] on [member profile/page]. Check the panel source, fields, permissions, page location, edit/read-only behaviour, and what members or staff should see. Give me the placement and testing checklist before any page change.\"",
+    "tasks": [
+      "list-your-custom-panels-and-what-each-one-holds",
+      "list-your-panel-designer-layouts-and-see-ones-fields",
+      "list-your-business-objects-and-see-ones-fields",
+      "see-the-iparts-on-a-page-and-their-settings",
+      "list-the-ipart-types-you-can-add-to-a-page",
+      "check-that-a-form-can-be-shown-on-a-page",
+      "get-the-steps-to-check-who-can-open-a-protected-page"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-08-05",
+    "title": "Add a page to navigation and plan an old-URL redirect",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#add-a-page-to-navigation-and-plan-an-old-url-redirect",
+    "type": "Review then change",
+    "for": "Digital team, Communications team",
+    "ask": "\"Please prepare navigation for [page title/URL]. Check the current navigation location, audience, label, order, old URL if any, and redirect need. Show the navigation and redirect plan before making changes, then verify the final routes after approval.\"",
+    "tasks": [
+      "see-your-menu-items-and-redirect-rules-together",
+      "see-your-shortcuts-in-manage-shortcuts",
+      "add-a-page-to-the-sites-menu",
+      "move-a-menu-item-before-or-after-another-or-under-another-menu",
+      "create-a-custom-shortcut-to-a-page",
+      "make-a-websites-shortcut-changes-take-effect-straight-away",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update",
+      "Run"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ removes or moves a menu item, brings in navigation exported from another iMIS site, or changes shortcuts or redirect rules, it asks you to approve it. A move shows you where the item will go, and whether its address changes."
+    ]
+  },
+  {
+    "id": "R-08-06",
+    "title": "Build a polished landing page layout",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#build-a-polished-landing-page-layout",
+    "type": "Multi-step plan",
+    "for": "Digital team, Marketing team",
+    "ask": "\"Please design a landing page for [campaign/service/event] using our brand system. Include hero message, evidence points, calls to action, key sections, accessibility notes, and the iMIS page/component plan. Show the layout and content first; only create assets after approval.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "turn-a-pattern-from-your-brands-examples-into-page-markup",
+      "create-a-page-layout-such-as-a-grid-of-rows-and-columns",
+      "create-a-content-page-or-content-folder",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ restores a backup over existing content, replaces a layout, a file or a page's content, changes who can open a page, recycles a page or folder, deletes an uploaded file, installs or uninstalls a custom iPart, or imports a page, a page layout or a custom iPart, it shows you a preview of the change and asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-08-07",
+    "title": "Publish a page set and verify the routes are live",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#publish-a-page-set-and-verify-the-routes-are-live",
+    "type": "Guided handoff",
+    "for": "Digital team",
+    "ask": "\"Please prepare launch verification for [page set or section]. Check each page status, URL, navigation, permissions, important links, forms or iParts, and mobile/desktop rendering where possible. Tell me what is live, what still needs publishing, and what staff should fix before announcement.\"",
+    "tasks": [
+      "browse-your-content-folders-and-pages",
+      "see-your-sitemap-and-sidebar-menu-items",
+      "see-the-iparts-on-a-page-and-their-settings",
+      "get-the-steps-to-check-who-can-open-a-protected-page",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member",
+      "see-how-a-page-looks-on-a-phone-or-a-tablet"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-08-08",
+    "title": "Apply brand styling to a page section",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#apply-brand-styling-to-a-page-section",
+    "type": "Guided handoff",
+    "for": "Digital team, Brand owner",
+    "ask": "\"Please review [page/section] against our design system and propose updates to colours, typography, spacing, buttons, and content structure. Show before-and-after guidance and any content changes. Wait for approval before updating the page or CSS/content.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "see-the-iparts-on-a-page-and-their-settings",
+      "see-the-stored-content-of-one-ipart-on-a-page",
+      "change-the-html-in-a-content-ipart",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ changes or removes an iPart that is already on a page, it shows you a preview of every change it would make and asks you to approve it. If someone changes the page after the preview, AgentZ stops."
+    ]
+  },
+  {
+    "id": "R-08-09",
+    "title": "Audit site routes before launch or cleanup",
+    "collection": "Member portal and website recipes",
+    "link": "/docs/recipes/member-portal-and-website-recipes/#audit-site-routes-before-launch-or-cleanup",
+    "type": "Look up",
+    "for": "Digital team, Web owner",
+    "ask": "\"Please audit the [site/section] route inventory. List pages, URLs, publish status if visible, navigation presence, broken or duplicate routes, stale pages, missing owners, and SEO/readiness issues. Give me a prioritised cleanup list and do not change anything.\"",
+    "tasks": [
+      "see-a-profile-of-your-sites-folders-menus-layouts-and-themes",
+      "browse-your-content-folders-and-pages",
+      "see-your-menu-items-and-redirect-rules-together",
+      "see-your-shortcuts-in-manage-shortcuts",
+      "check-the-addresses-and-search-settings-of-your-public-sitemap",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-09-01",
+    "title": "Audit existing forms and where they appear",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#audit-existing-forms-and-where-they-appear",
+    "type": "Look up",
+    "for": "Forms owner, Digital team",
+    "ask": "\"Please audit forms for [site/process]. Show active forms, draft or old forms, the pages where they appear, submission purpose, owner if visible, writeback target, notifications, and obvious launch risks. Do not change forms or pages.\"",
+    "tasks": [
+      "list-your-forms-with-their-fields-submissions-and-open-gaps",
+      "find-which-pages-a-form-appears-on",
+      "record-how-an-existing-form-works-before-you-change-it",
+      "check-whether-a-form-is-ready-to-launch"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-09-02",
+    "title": "Build a member contact-update form",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#build-a-member-contact-update-form",
+    "type": "Multi-step plan",
+    "for": "Membership team, Digital team",
+    "ask": "\"Please design a member contact-update form for [audience]. Include fields for [address/phone/email/preferences], validation, member-only access, writeback expectations, confirmation message, and staff review needs. Show the form plan and test cases before creating or placing anything.\"",
+    "tasks": [
+      "check-which-form-fields-and-controls-your-site-supports",
+      "plan-a-form-and-see-which-routes-imis-supports-for-it",
+      "build-a-new-form-in-form-builder",
+      "check-that-a-form-can-be-shown-on-a-page",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "check-how-a-form-page-looks-to-a-visitor-or-member",
+      "test-a-form-by-submitting-it-as-a-visitor-member-or-staff-member",
+      "check-what-a-form-submission-saved-sent-and-created"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes, converts, moves or deletes forms, form groups or multi-row layouts, restores an earlier version of a form, or approves, rejects or returns submissions or adds reviewer notes, it asks you to approve it.",
+      "Before AgentZ sets what happens when someone submits a form, or makes test submissions that change data or send emails, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-09-03",
+    "title": "Design a membership application form",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#design-a-membership-application-form",
+    "type": "Multi-step plan",
+    "for": "Membership team, Digital team",
+    "ask": "\"Please design a membership application form for [member type]. Include required applicant details, eligibility questions, supporting information, fee or payment expectations, duplicate-check step, approval workflow, confirmation copy, and staff notification. Show the plan before building or publishing.\"",
+    "tasks": [
+      "plan-a-form-and-see-which-routes-imis-supports-for-it",
+      "check-which-form-fields-and-controls-your-site-supports",
+      "build-a-new-form-in-form-builder",
+      "create-a-form-group",
+      "plan-and-check-the-step-that-runs-after-a-form-is-submitted",
+      "check-that-a-form-can-be-shown-on-a-page",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "test-a-form-by-submitting-it-as-a-visitor-member-or-staff-member",
+      "check-what-a-form-submission-saved-sent-and-created"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes, converts, moves or deletes forms, form groups or multi-row layouts, restores an earlier version of a form, or approves, rejects or returns submissions or adds reviewer notes, it asks you to approve it.",
+      "Before AgentZ sets what happens when someone submits a form, or makes test submissions that change data or send emails, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-09-04",
+    "title": "Design a nomination, survey, or approval form",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#design-a-nomination-survey-or-approval-form",
+    "type": "Multi-step plan",
+    "for": "Governance team, Membership team, Digital team",
+    "ask": "\"Please design a [nomination/survey/application] form for [purpose]. Include audience, questions, required evidence, routing or approval steps, confirmation message, reporting fields, and closure date. Show the staff workflow and test plan before any form is created or changed.\"",
+    "tasks": [
+      "plan-a-form-and-see-which-routes-imis-supports-for-it",
+      "check-which-form-fields-and-controls-your-site-supports",
+      "build-a-new-form-in-form-builder",
+      "create-a-form-group",
+      "see-which-fields-you-can-report-on-from-form-answers",
+      "test-a-form-by-submitting-it-as-a-visitor-member-or-staff-member",
+      "check-what-a-form-submission-saved-sent-and-created"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes, converts, moves or deletes forms, form groups or multi-row layouts, restores an earlier version of a form, or approves, rejects or returns submissions or adds reviewer notes, it asks you to approve it.",
+      "Before AgentZ sets what happens when someone submits a form, or makes test submissions that change data or send emails, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-09-05",
+    "title": "Place a form on a portal page and verify it is connected",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#place-a-form-on-a-portal-page-and-verify-it-is-connected",
+    "type": "Multi-step plan",
+    "for": "Digital team, Forms owner",
+    "ask": "\"Please prepare placement of [form name] on [page/URL]. Check the page, audience permissions, form binding, confirmation behaviour, notifications, and test-submission plan. Show the placement steps and do not publish or change the page until I approve.\"",
+    "tasks": [
+      "check-that-a-form-can-be-shown-on-a-page",
+      "see-the-iparts-on-a-page-and-their-settings",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "publish-a-page-or-content-folder",
+      "find-which-pages-a-form-appears-on",
+      "check-how-a-form-page-looks-to-a-visitor-or-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Run"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-09-06",
+    "title": "Run a controlled form test and verify writeback",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#run-a-controlled-form-test-and-verify-writeback",
+    "type": "Multi-step plan",
+    "for": "Forms owner, Membership team",
+    "ask": "\"Please help run a controlled test for [form name]. Use test person [name/ID] or create a safe test plan, submit the expected values, then verify confirmation, notifications, response record, and any contact/profile writeback. Do not use real member changes unless I confirm the test record.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "record-how-an-existing-form-works-before-you-change-it",
+      "test-a-form-by-submitting-it-as-a-visitor-member-or-staff-member",
+      "check-what-a-form-submission-saved-sent-and-created",
+      "put-the-on-behalf-of-contact-back-after-a-staff-form-test"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ sets what happens when someone submits a form, or makes test submissions that change data or send emails, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-09-07",
+    "title": "Profile form responses for reporting",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#profile-form-responses-for-reporting",
+    "type": "Multi-step plan",
+    "for": "Forms owner, Reporting team",
+    "ask": "\"Please analyse responses for [form name] during [date range]. Show counts, completion status, key answers, missing or invalid data, owner follow-ups, and recommended report columns. If a reusable report is needed, show the design before creating it.\"",
+    "tasks": [
+      "list-your-forms-with-their-fields-submissions-and-open-gaps",
+      "list-records-of-a-kind-agentz-supports-by-the-conditions-that-kind-allows",
+      "see-which-fields-you-can-report-on-from-form-answers",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-09-08",
+    "title": "Gate a form for launch with a readiness checklist",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#gate-a-form-for-launch-with-a-readiness-checklist",
+    "type": "Look up",
+    "for": "Forms owner, Digital team, Process owner",
+    "ask": "\"Please perform a launch-readiness check for [form name/page]. Review fields, required questions, permissions, page placement, confirmation, notifications, writeback, reporting, accessibility, and owner sign-off. Give me a red/amber/green checklist and do not change anything.\"",
+    "tasks": [
+      "check-whether-a-form-is-ready-to-launch",
+      "record-how-an-existing-form-works-before-you-change-it",
+      "find-which-pages-a-form-appears-on",
+      "check-a-form-pages-security-spam-protection-and-privacy",
+      "check-how-a-form-page-looks-to-a-visitor-or-member",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member",
+      "see-which-fields-you-can-report-on-from-form-answers"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-09-09",
+    "title": "Add and prove cloud REST post-processing",
+    "collection": "Forms and applications recipes",
+    "link": "/docs/recipes/forms-and-applications-recipes/#add-and-prove-cloud-rest-post-processing",
+    "type": "Multi-step plan",
+    "for": "Forms owner, Integration team",
+    "ask": "\"Please add supported cloud REST post-processing to [form name] so a successful submission [desired supported record outcome]. Show the source/domain-owner assessment, target before state, generated process-page and form binding plan, rollback, and cleanup plan before changing anything. Then run one controlled submission and prove the exact target changed.\"",
+    "tasks": [
+      "record-how-an-existing-form-works-before-you-change-it",
+      "plan-and-check-the-step-that-runs-after-a-form-is-submitted",
+      "read-a-record-of-a-kind-agentz-supports-in-full-by-its-type-and-id",
+      "create-a-content-page-or-content-folder",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "publish-a-page-or-content-folder",
+      "change-a-forms-fields-layout-or-rules",
+      "test-a-form-by-submitting-it-as-a-visitor-member-or-staff-member",
+      "check-what-a-form-submission-saved-sent-and-created",
+      "put-the-on-behalf-of-contact-back-after-a-staff-form-test"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Run",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes, converts, moves or deletes forms, form groups or multi-row layouts, restores an earlier version of a form, or approves, rejects or returns submissions or adds reviewer notes, it asks you to approve it.",
+      "Before AgentZ sets what happens when someone submits a form, or makes test submissions that change data or send emails, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-10-01",
+    "title": "Triage the duplicate-candidate backlog",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#triage-the-duplicate-candidate-backlog",
+    "type": "Look up",
+    "for": "Data quality team, Membership team",
+    "ask": "\"Please review the current duplicate-candidate backlog. Group likely people duplicates, likely organisation duplicates, low-confidence matches, and records needing more evidence. Show counts, examples, risk level, and recommended review order. Do not merge anything.\"",
+    "tasks": [
+      "find-possible-duplicate-contacts-and-organisations",
+      "read-a-record-of-a-kind-agentz-supports-in-full-by-its-type-and-id"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-10-02",
+    "title": "Review one possible duplicate pair",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#review-one-possible-duplicate-pair",
+    "type": "Look up",
+    "for": "Data quality team, Member services",
+    "ask": "\"Please compare [record A] and [record B] as possible duplicates. Show names, emails, addresses, membership, invoices/payments, gifts, events, groups, communications, login/access, and any conflicting values. Recommend merge, do not merge, or needs more evidence, but do not merge anything.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-whether-a-contact-has-a-sign-in-account"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-10-03",
+    "title": "Merge two duplicate person records after explicit approval",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#merge-two-duplicate-person-records-after-explicit-approval",
+    "type": "Review then change",
+    "for": "Data quality lead, Membership manager",
+    "ask": "\"Please prepare a person-record merge for [duplicate record] into [survivor record]. First repeat the evidence, survivor choice, fields that differ, finance/gifts/events/groups/login risks, and exact irreversible effect. Give me the required confirmation wording and do not merge until I provide it.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "merge-two-duplicate-contacts",
+      "check-the-status-of-a-contact-merge"
+    ],
+    "kinds": [
+      "Read",
+      "Run"
+    ],
+    "money": false,
+    "approvals": [
+      "Before every merge, AgentZ asks you to approve it, because a merge is permanent and cannot be undone."
+    ]
+  },
+  {
+    "id": "R-10-04",
+    "title": "Merge two duplicate organisation records after explicit approval",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#merge-two-duplicate-organisation-records-after-explicit-approval",
+    "type": "Review then change",
+    "for": "Data quality lead, Membership manager",
+    "ask": "\"Please prepare an organisation-record merge for [duplicate organisation] into [survivor organisation]. Compare names, addresses, contacts, memberships, invoices, orders, events, advertising, and relationships. Show the irreversible effect and required confirmation wording. Do not merge until I approve exactly.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-an-organisation-and-its-contacts",
+      "see-a-contacts-relationships-and-organisation-links",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-orders-and-order-stage-notification-logs",
+      "list-media-orders-and-see-an-orders-details",
+      "merge-two-duplicate-organisations",
+      "check-the-status-of-a-contact-merge"
+    ],
+    "kinds": [
+      "Read",
+      "Run"
+    ],
+    "money": false,
+    "approvals": [
+      "Before every merge, AgentZ asks you to approve it, because a merge is permanent and cannot be undone."
+    ]
+  },
+  {
+    "id": "R-10-05",
+    "title": "Audit key records after a merge",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#audit-key-records-after-a-merge",
+    "type": "Look up",
+    "for": "Data quality team, Membership team",
+    "ask": "\"Please audit [survivor record] after the merge completed. Check membership, contact details, invoices/payments, gifts, events, groups, communications, login/access, duplicates, and recent activity. Tell me what looks correct, what needs staff repair, and what evidence you cannot verify.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "check-the-status-of-a-contact-merge",
+      "see-the-full-picture-of-a-member-before-you-change-anything",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-donors-giving-pledges-and-gift-aid-declarations",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "see-a-contacts-activity-and-interactions",
+      "find-possible-duplicate-contacts-and-organisations"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-10-06",
+    "title": "Find missing or poor-quality contact data",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#find-missing-or-poor-quality-contact-data",
+    "type": "Multi-step plan",
+    "for": "Data quality team, Membership team",
+    "ask": "\"Please find contact records in [scope] with missing or poor-quality data: no email, invalid-looking email, missing address, blank required fields, bad postcodes, missing consent, or inconsistent member status. Group by issue type, priority, and likely owner. Do not update records yet.\"",
+    "tasks": [
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-10-07",
+    "title": "Check a file or cohort for duplicates before import",
+    "collection": "Data quality and duplicates recipes",
+    "link": "/docs/recipes/data-quality-and-duplicates-recipes/#check-a-file-or-cohort-for-duplicates-before-import",
+    "type": "Multi-step plan",
+    "for": "Data quality team, Imports team",
+    "ask": "\"Before we import [file/cohort], please compare the incoming people or organisations with existing iMIS records. Flag exact matches, likely matches, missing identifiers, bad emails or addresses, and records needing manual decision. Give me an import-ready exception list and do not create records.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "find-possible-duplicate-contacts-and-organisations"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-11-01",
+    "title": "Review import types and recent import batches",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#review-import-types-and-recent-import-batches",
+    "type": "Look up",
+    "for": "Imports team, System administrator",
+    "ask": "\"Please show the import file types and recent import batches available in iMIS. Summarise what each appears to be for, recent status, owner clues, error posture, and which import paths look safe to reuse or need review. Do not create or post any imports.\"",
+    "tasks": [
+      "list-import-batches-import-file-types-and-their-logs",
+      "see-who-changed-an-import-batch",
+      "explain-why-an-import-failed"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-11-02",
+    "title": "Check status and log for an import batch",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#check-status-and-log-for-an-import-batch",
+    "type": "Look up",
+    "for": "Imports team, Support team",
+    "ask": "\"Please check import batch [batch name/ID]. Show status, record counts, successful rows, failed rows, warnings, log messages, affected records if visible, and the next action staff should take. Do not retry or post anything.\"",
+    "tasks": [
+      "list-import-batches-import-file-types-and-their-logs",
+      "explain-why-an-import-failed",
+      "check-that-the-records-an-import-created-exist"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-11-03",
+    "title": "Review an import mapping before using it",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#review-an-import-mapping-before-using-it",
+    "type": "Look up",
+    "for": "Imports team, System administrator",
+    "ask": "\"Please inspect import mapping [file type/name]. Explain which fields it expects, what iMIS records it updates or creates, required values, lookup fields, duplicate-match behaviour if visible, and risks for the new file. Do not change the mapping.\"",
+    "tasks": [
+      "list-import-batches-import-file-types-and-their-logs"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-11-04",
+    "title": "Post an existing import batch after final review",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#post-an-existing-import-batch-after-final-review",
+    "type": "Review then change",
+    "for": "Imports team, Data owner",
+    "ask": "\"Please prepare to post import batch [batch name/ID]. First show file purpose, mapping, record counts, validation status, warnings, sample rows, duplicate risks, and exactly what records will be created or updated. Give me the confirmation wording and do not post until I approve.\"",
+    "tasks": [
+      "list-import-batches-import-file-types-and-their-logs",
+      "find-possible-duplicate-contacts-and-organisations",
+      "post-an-import-batch-that-imis-has-checked",
+      "check-that-the-records-an-import-created-exist",
+      "compare-imported-contacts-gifts-and-orders-with-the-batch"
+    ],
+    "kinds": [
+      "Read",
+      "Run"
+    ],
+    "money": true,
+    "approvals": [
+      "Before AgentZ creates, posts, retries or rolls back an import batch, or changes import setup, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-11-05",
+    "title": "Diagnose a failed or partial import",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#diagnose-a-failed-or-partial-import",
+    "type": "Multi-step plan",
+    "for": "Imports team, Data quality team",
+    "ask": "\"Please diagnose failed or partial import [batch name/ID]. Group errors by cause, show examples, identify records that succeeded, records needing correction, duplicate or lookup problems, and whether a rerun would be safe. Give me a remediation plan before any retry.\"",
+    "tasks": [
+      "list-import-batches-import-file-types-and-their-logs",
+      "explain-why-an-import-failed",
+      "check-that-the-records-an-import-created-exist",
+      "compare-imported-contacts-gifts-and-orders-with-the-batch",
+      "find-possible-duplicate-contacts-and-organisations",
+      "list-the-general-lookup-tables-and-their-values"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-11-06",
+    "title": "Prepare a new import batch record",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#prepare-a-new-import-batch-record",
+    "type": "Review then change",
+    "for": "Imports team",
+    "ask": "\"Please prepare a new import batch for [purpose/file] using [import type]. Check the mapping, required columns, file readiness, owner, expected counts, duplicate rules, and validation plan. Show me the batch setup before creating it.\"",
+    "tasks": [
+      "list-import-batches-import-file-types-and-their-logs",
+      "create-an-import-batch-record"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, posts, retries or rolls back an import batch, or changes import setup, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-11-07",
+    "title": "Assess website and content posture before migration",
+    "collection": "Imports and migration recipes",
+    "link": "/docs/recipes/imports-and-migration-recipes/#assess-website-and-content-posture-before-migration",
+    "type": "Look up",
+    "for": "Digital team, Migration team",
+    "ask": "\"Please assess the current iMIS website/content posture before migration. Show sites, key page sections, navigation, forms, queries, custom panels, broken or stale routes, and migration risks. Give me a practical migration-readiness report and do not change anything.\"",
+    "tasks": [
+      "see-how-your-websites-are-set-up",
+      "see-a-profile-of-your-sites-folders-menus-layouts-and-themes",
+      "browse-your-content-folders-and-pages",
+      "see-your-sitemap-and-sidebar-menu-items",
+      "list-your-forms-with-their-fields-submissions-and-open-gaps",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "list-your-custom-panels-and-what-each-one-holds",
+      "check-the-addresses-and-search-settings-of-your-public-sitemap",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-12-01",
+    "title": "Plan a new custom data area for contacts",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#plan-a-new-custom-data-area-for-contacts",
+    "type": "Guided handoff",
+    "for": "System administrator, Membership team",
+    "ask": "\"Please help design a new custom data area for [purpose] on contact records. Include fields, data types, required values, privacy/access needs, reporting needs, form or panel use, and sample records. Show the design and iMIS setup handoff before creating anything.\"",
+    "tasks": [
+      "list-your-business-objects-and-see-ones-fields",
+      "list-your-custom-panels-and-what-each-one-holds",
+      "list-the-general-lookup-tables-and-their-values",
+      "check-which-panel-fields-queries-and-pages-can-use"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-12-02",
+    "title": "Design a staff panel over custom data",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#design-a-staff-panel-over-custom-data",
+    "type": "Guided handoff",
+    "for": "System administrator, Operations team",
+    "ask": "\"Please design a staff panel for [custom data area]. Group fields into a usable layout, set labels and help text, identify required fields, visibility, edit permissions, and validation concerns. Show the panel design and test plan before any setup changes.\"",
+    "tasks": [
+      "list-your-business-objects-and-see-ones-fields",
+      "list-your-panel-designer-layouts-and-see-ones-fields",
+      "lay-out-a-new-panel-over-a-business-object"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes or deletes a panel layout, it asks you to approve it. If anything has changed since it showed you the preview, it asks you to approve it again."
+    ]
+  },
+  {
+    "id": "R-12-03",
+    "title": "Place a custom panel on a profile or portal page",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#place-a-custom-panel-on-a-profile-or-portal-page",
+    "type": "Guided handoff",
+    "for": "Digital team, System administrator",
+    "ask": "\"Please plan placing [panel/custom data view] on [staff profile/member portal page]. Check the page, audience, read/edit permissions, field behaviour, save/writeback expectations, and testing steps. Give me the placement handoff before any page change.\"",
+    "tasks": [
+      "list-your-custom-panels-and-what-each-one-holds",
+      "see-the-iparts-on-a-page-and-their-settings",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page",
+      "publish-a-page-or-content-folder",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Run"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-12-04",
+    "title": "Read or update one contact custom-data row",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#read-or-update-one-contact-custom-data-row",
+    "type": "Review then change",
+    "for": "Membership team, System administrator",
+    "ask": "\"Please review custom data [area/field] for [contact name/ID]. Show current values, last-known context if visible, required fields, and the exact change requested: [change]. Stop before updating, then read back the row after approval.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "list-your-business-objects-and-see-ones-fields",
+      "see-the-records-stored-in-a-custom-panel",
+      "change-a-record-in-a-custom-panel"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ adds, changes or removes panel records, or changes fields or how they are mapped, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-12-05",
+    "title": "Add a value to a dropdown or lookup list",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#add-a-value-to-a-dropdown-or-lookup-list",
+    "type": "Review then change",
+    "for": "System administrator, Process owner",
+    "ask": "\"Please prepare adding [new value] to lookup list [list name] for [purpose]. Check existing values, spelling, duplicates, sort order, where the list is used, and whether old reports/forms will be affected. Show the change plan before adding it.\"",
+    "tasks": [
+      "list-the-general-lookup-tables-and-their-values",
+      "add-a-value-to-a-general-lookup-table"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ adds, changes or removes lookup values, especially member types, status codes, countries and finance tables, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-12-06",
+    "title": "Plan a new user-defined field",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#plan-a-new-user-defined-field",
+    "type": "Guided handoff",
+    "for": "System administrator, Department owner",
+    "ask": "\"Please help plan a new field for [business purpose]. Check whether an existing field, custom panel, tag, or lookup already covers it. Recommend field name, label, type, allowed values, owner, reporting use, and where staff will maintain it. Do not create it until the design is approved.\"",
+    "tasks": [
+      "list-the-user-defined-fields-on-content-records",
+      "see-where-user-defined-fields-are-used-and-which-kinds-agentz-supports",
+      "list-your-business-objects-and-see-ones-fields",
+      "list-your-custom-panels-and-what-each-one-holds",
+      "see-your-content-tags",
+      "list-the-general-lookup-tables-and-their-values"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-12-07",
+    "title": "Make an existing custom view available for reporting",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#make-an-existing-custom-view-available-for-reporting",
+    "type": "Guided handoff",
+    "for": "System administrator, Reporting team",
+    "ask": "\"Please review whether [existing view/source] can be made available for iMIS reporting. Explain what it contains, key fields, joins or identifiers, security concerns, sample rows, and the setup handoff needed. Do not publish it to reporting until approved.\"",
+    "tasks": [
+      "list-your-business-objects-and-see-ones-fields",
+      "check-which-panel-fields-queries-and-pages-can-use",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-an-expression-builder-business-object-in-the-business-object-designer",
+      "run-a-saved-query-and-see-its-rows"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes or deletes a business object, runs its test, or creates a table with calculated fields, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-12-08",
+    "title": "Create a tag or category vocabulary for content lists",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#create-a-tag-or-category-vocabulary-for-content-lists",
+    "type": "Review then change",
+    "for": "Digital team, Content owner",
+    "ask": "\"Please design a tag/category set for [content/resource area]. Review existing tags, proposed labels, where they will appear, reporting or filtering needs, and governance rules. Show the vocabulary and examples before adding values or updating content.\"",
+    "tasks": [
+      "see-your-content-tags",
+      "see-your-tagged-list-formats",
+      "see-which-tags-a-page-has",
+      "add-a-content-tag-on-the-imis-tags-screen",
+      "add-or-remove-tags-on-a-page-so-it-shows-in-a-tagged-list"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ adds or deletes tags, creates, changes or deletes tagged list formats, or tags content, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-12-09",
+    "title": "Audit and extend the custom data model safely",
+    "collection": "Custom data model recipes",
+    "link": "/docs/recipes/custom-data-model-recipes/#audit-and-extend-the-custom-data-model-safely",
+    "type": "Multi-step plan",
+    "for": "System administrator, Leadership team",
+    "ask": "\"Please audit our custom data model for [area/process]. Inventory custom fields, panels, lookups, tags, reports, and pages using them. Identify duplicates, unused items, unclear ownership, and the safest way to add [new requirement]. Show the plan before any changes.\"",
+    "tasks": [
+      "list-your-business-objects-and-see-ones-fields",
+      "list-your-panel-designer-layouts-and-see-ones-fields",
+      "list-your-custom-panels-and-what-each-one-holds",
+      "list-the-user-defined-fields-on-content-records",
+      "see-where-user-defined-fields-are-used-and-which-kinds-agentz-supports",
+      "list-the-general-lookup-tables-and-their-values",
+      "see-your-content-tags",
+      "check-which-panel-fields-queries-and-pages-can-use"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-13-01",
+    "title": "Design a scheduled renewal reminder task",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#design-a-scheduled-renewal-reminder-task",
+    "type": "Guided handoff",
+    "for": "Membership team, Communications team",
+    "ask": "\"Please design a scheduled renewal reminder for [member group/renewal cycle]. Define who should be included, exclusions, timing, template, test recipient, approval step, and success checks. Show the automation plan and do not create or enable the task until approved.\"",
+    "tasks": [
+      "list-process-automation-tasks-and-their-settings",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "find-an-email-template-and-see-who-it-sends-to",
+      "preview-who-a-communication-goes-to-and-how-it-looks",
+      "test-a-task-design-with-a-switched-off-copy-it-then-removes",
+      "create-a-process-automation-task-that-emails-or-runs-a-job"
+    ],
+    "kinds": [
+      "Read",
+      "Run",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes, deletes or runs a task, changes a schedule, or runs any automation that changes records, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-13-02",
+    "title": "Run an existing on-demand task after confirmation",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#run-an-existing-on-demand-task-after-confirmation",
+    "type": "Review then change",
+    "for": "Operations team, System administrator",
+    "ask": "\"Please prepare to run task [task name]. Show what it is for, last run status, expected audience or records, parameters, risks, and what output or logs we should check. Give me the exact confirmation step and do not run it until I approve.\"",
+    "tasks": [
+      "list-process-automation-tasks-and-their-settings",
+      "read-a-tasks-logs-and-explain-why-it-failed",
+      "preview-who-a-communication-goes-to-and-how-it-looks",
+      "run-a-process-automation-task-now"
+    ],
+    "kinds": [
+      "Read",
+      "Run"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes, deletes or runs a task, changes a schedule, or runs any automation that changes records, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-13-03",
+    "title": "Diagnose a failed automation task",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#diagnose-a-failed-automation-task",
+    "type": "Look up",
+    "for": "Operations team, Support team",
+    "ask": "\"Please investigate failed task [task name/run/date]. Show status, log messages, affected records, likely cause, whether anything partially completed, and the safest remediation steps. Do not retry or change the task yet.\"",
+    "tasks": [
+      "list-process-automation-tasks-and-their-settings",
+      "read-a-tasks-logs-and-explain-why-it-failed",
+      "see-who-changed-a-process-automation-task"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-13-04",
+    "title": "Triage stuck workflow queue items",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#triage-stuck-workflow-queue-items",
+    "type": "Look up",
+    "for": "Operations team, System administrator",
+    "ask": "\"Please review the workflow queue for stuck, failed, or old items. Group by workflow/process, age, owner, error reason if visible, and likely next action. Show examples and do not approve, reject, delete, or reroute anything yet.\"",
+    "tasks": [
+      "list-workflow-tasks-pending-work-items-and-participants",
+      "see-publishing-servers-content-authority-groups-and-the-workflow-queue",
+      "get-the-steps-to-clear-a-stuck-workflow-task-or-work-item"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-13-05",
+    "title": "Plan an email triggered by a new certification registration",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#plan-an-email-triggered-by-a-new-certification-registration",
+    "type": "Guided handoff",
+    "for": "CPD administrator, Communications team",
+    "ask": "\"Please design an automation that emails [recipient/team/member] when a new registration is created for [certification programme]. Define the trigger, audience, template, data fields, exclusions, test case, and approval path. Show the plan before creating or enabling anything.\"",
+    "tasks": [
+      "list-and-search-your-certification-programmes",
+      "list-process-automation-tasks-and-their-settings",
+      "find-an-email-template-and-see-who-it-sends-to",
+      "create-an-email-template-including-one-that-lists-query-results",
+      "test-a-task-design-with-a-switched-off-copy-it-then-removes",
+      "create-a-process-automation-task-that-emails-or-runs-a-job"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Run"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, changes or removes a template, notification set, message or communication type, or changes a recipient list or someone's communication preferences, it asks you to approve it.",
+      "Before AgentZ creates, changes, deletes or runs a task, changes a schedule, or runs any automation that changes records, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-13-06",
+    "title": "Compare workflow queue and automation task inventory",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#compare-workflow-queue-and-automation-task-inventory",
+    "type": "Look up",
+    "for": "System administrator, Operations lead",
+    "ask": "\"Please compare current workflow queue posture with process automation task inventory. Show active tasks, failed or old runs, stuck workflow items, unclear ownership, duplicate processes, and areas needing cleanup. Give me a governance report and do not change anything.\"",
+    "tasks": [
+      "list-process-automation-tasks-and-their-settings",
+      "find-tasks-that-have-a-trigger-on-but-never-run",
+      "read-a-tasks-logs-and-explain-why-it-failed",
+      "see-who-changed-a-process-automation-task",
+      "list-workflow-tasks-pending-work-items-and-participants",
+      "see-publishing-servers-content-authority-groups-and-the-workflow-queue"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-13-07",
+    "title": "Create a handoff after a content workflow completes",
+    "collection": "Process automation recipes",
+    "link": "/docs/recipes/process-automation-recipes/#create-a-handoff-after-a-content-workflow-completes",
+    "type": "Guided handoff",
+    "for": "Digital team, Content owner",
+    "ask": "\"A content workflow for [page/content item] is ready for final action. Please summarise approval status, page location, publish status, navigation or redirect needs, owner sign-off, and browser verification steps. Give me the publish handoff and do not publish until the owner confirms.\"",
+    "tasks": [
+      "browse-your-content-folders-and-pages",
+      "see-publishing-servers-content-authority-groups-and-the-workflow-queue",
+      "see-your-menu-items-and-redirect-rules-together",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-01",
+    "title": "Map a new iMIS tenant before serious work starts",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#map-a-new-imis-tenant-before-serious-work-starts",
+    "type": "Look up",
+    "for": "System administrator, Project lead",
+    "ask": "\"Please orient me to this iMIS tenant. Show connection status, major modules visible, key data areas, site/content posture, reporting surface, payment or event capabilities, and anything missing that would affect AgentZ work. Keep it high level and do not change anything.\"",
+    "tasks": [
+      "check-agentz-is-connected-and-which-agentz-and-imis-versions-run",
+      "see-which-imis-modules-and-kinds-of-record-agentz-covers",
+      "see-which-kinds-of-record-your-imis-site-holds-and-their-fields",
+      "ask-what-agentz-can-and-cannot-do-in-an-area-of-imis",
+      "see-a-profile-of-your-sites-folders-menus-layouts-and-themes",
+      "list-your-reporting-services-reports-and-see-how-one-is-built",
+      "see-which-payment-gateways-your-site-uses"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-02",
+    "title": "Discover available data for one work area",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#discover-available-data-for-one-work-area",
+    "type": "Look up",
+    "for": "System administrator, Reporting team",
+    "ask": "\"Please discover what iMIS data is available for [area, such as events, billing, certification, forms, or custom panels]. Summarise useful records, key fields, relationships, likely reporting sources, and any permission or setup gaps. Do not create queries or change configuration yet.\"",
+    "tasks": [
+      "ask-what-agentz-can-and-cannot-do-in-an-area-of-imis",
+      "see-which-kinds-of-record-your-imis-site-holds-and-their-fields",
+      "see-how-imis-defines-a-kind-of-record-in-its-data-model",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "list-your-business-objects-and-see-ones-fields",
+      "check-which-panel-fields-queries-and-pages-can-use"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-03",
+    "title": "Audit a staff user security profile",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#audit-a-staff-user-security-profile",
+    "type": "Look up",
+    "for": "System administrator, Support lead",
+    "ask": "\"Please review access for staff user [name/email]. Show their visible iMIS profile, roles or groups, permission clues, login/access posture, and any mismatch that may explain what they can or cannot do. Do not change roles or credentials.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-whether-a-contact-has-a-sign-in-account",
+      "see-a-users-security-roles",
+      "list-the-security-roles-set-up-in-imis",
+      "see-who-changed-a-users-sign-in-account"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-04",
+    "title": "Plan a new staff user setup",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#plan-a-new-staff-user-setup",
+    "type": "Guided handoff",
+    "for": "System administrator, Operations lead",
+    "ask": "\"Please prepare setup for new staff user [name/email/role]. Identify the iMIS roles, groups, content access, reports, and login steps they likely need based on [job duties]. Show the setup checklist and approval points before creating credentials or assigning roles.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "list-the-security-roles-set-up-in-imis",
+      "list-groups-committees-chapters-and-group-classes",
+      "browse-your-content-folders-and-pages",
+      "get-the-steps-to-check-who-can-open-a-protected-page",
+      "list-your-reporting-services-reports-and-see-how-one-is-built"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-05",
+    "title": "Review core system setup for a process area",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#review-core-system-setup-for-a-process-area",
+    "type": "Look up",
+    "for": "System administrator, Consultant",
+    "ask": "\"Please review core setup for [process area]. Include relevant customer/member types, settings, lookup values, localisation, finance or tax posture if relevant, and data-source availability. Summarise what looks ready, missing, or risky. Do not change settings.\"",
+    "tasks": [
+      "look-up-core-settings-such-as-customer-types-cultures-and-phrases",
+      "see-your-settings-membership-values",
+      "see-your-settings-contacts-values",
+      "list-the-general-lookup-tables-and-their-values",
+      "see-your-settings-finance-general-values",
+      "see-gl-accounts-vat-rules-tax-schedules-price-sheets-and-payment-terms",
+      "see-your-settings-events-general-values",
+      "see-your-settings-fundraising-general-values",
+      "see-which-kinds-of-record-your-imis-site-holds-and-their-fields"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-06",
+    "title": "Review content authority groups",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#review-content-authority-groups",
+    "type": "Look up",
+    "for": "System administrator, Digital team",
+    "ask": "\"Please review content authority groups for [site/section]. Show groups, likely purpose, pages or content they affect if visible, users or roles where available, and risks such as old groups or over-broad access. Do not change security.\"",
+    "tasks": [
+      "see-publishing-servers-content-authority-groups-and-the-workflow-queue",
+      "browse-your-content-folders-and-pages",
+      "list-the-security-roles-set-up-in-imis",
+      "get-the-steps-to-check-who-can-open-a-protected-page"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-07",
+    "title": "Pre-flight the data source for a query or panel",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#pre-flight-the-data-source-for-a-query-or-panel",
+    "type": "Look up",
+    "for": "Reporting team, System administrator",
+    "ask": "\"Before we build [query/panel/report], please review the proposed data source [source/view/table if known]. Show what records it contains, useful fields, identifiers, sample rows, security concerns, and whether there is a better supported source. Do not build the asset yet.\"",
+    "tasks": [
+      "see-which-kinds-of-record-your-imis-site-holds-and-their-fields",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "list-records-of-a-kind-agentz-supports-by-the-conditions-that-kind-allows",
+      "list-your-business-objects-and-see-ones-fields",
+      "check-which-panel-fields-queries-and-pages-can-use"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-14-08",
+    "title": "Handle an unusual iMIS record type safely",
+    "collection": "System configuration and security recipes",
+    "link": "/docs/recipes/system-configuration-and-security-recipes/#handle-an-unusual-imis-record-type-safely",
+    "type": "Guided handoff",
+    "for": "System administrator, Consultant",
+    "ask": "\"I need help with an unusual iMIS record type: [entity/source/process]. Please first explain what AgentZ can safely read, whether a purpose-built workflow exists, what the risks are, and what evidence you need. Do not create, update, delete, or execute anything unless we agree a bounded plan.\"",
+    "tasks": [
+      "ask-what-agentz-can-and-cannot-do-in-an-area-of-imis",
+      "see-which-imis-modules-and-kinds-of-record-agentz-covers",
+      "see-how-imis-defines-a-kind-of-record-in-its-data-model",
+      "list-records-of-a-kind-agentz-supports-by-the-conditions-that-kind-allows",
+      "read-a-record-of-a-kind-agentz-supports-in-full-by-its-type-and-id"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-15-01",
+    "title": "Review advertising setup and rate cards",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#review-advertising-setup-and-rate-cards",
+    "type": "Look up",
+    "for": "Advertising team, Finance team",
+    "ask": "\"Please review advertising setup for [publication/channel]. Show publications, ad sizes or placements, rate cards, active dates, finance coding clues, and anything that looks missing or inconsistent. Do not create or change ad records.\"",
+    "tasks": [
+      "see-an-overview-of-your-advertising-setup-and-orders",
+      "see-media-assets-issue-dates-ad-sizes-and-rate-cards",
+      "see-gl-accounts-vat-rules-tax-schedules-price-sheets-and-payment-terms"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-15-02",
+    "title": "Add or update an advertising media asset or ad size",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#add-or-update-an-advertising-media-asset-or-ad-size",
+    "type": "Review then change",
+    "for": "Advertising team, Publication manager",
+    "ask": "\"Please prepare setup for [new publication/ad size/placement]. Check existing media assets, sizes, naming, availability dates, rate-card links, production specs, and finance coding. Show the proposed setup before creating or updating anything.\"",
+    "tasks": [
+      "see-media-assets-issue-dates-ad-sizes-and-rate-cards",
+      "see-gl-accounts-vat-rules-tax-schedules-price-sheets-and-payment-terms",
+      "add-a-media-asset-ad-size-rate-card-sales-rep-or-territory",
+      "change-a-media-asset-ad-size-rate-card-sales-rep-or-territory"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ changes advertising setup, creates, changes or removes media orders, uploads creative files or attaches signed documents, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-15-03",
+    "title": "Check availability before booking an ad placement",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#check-availability-before-booking-an-ad-placement",
+    "type": "Look up",
+    "for": "Advertising sales, Publication manager",
+    "ask": "\"Please check inventory for [publication/issue/placement/date]. Show what is available, already booked, reserved, conflicting, or unclear. Include advertiser/order references where visible and recommend whether [advertiser] can be offered the placement. Do not book anything yet.\"",
+    "tasks": [
+      "see-media-assets-issue-dates-ad-sizes-and-rate-cards",
+      "check-available-ad-space-for-an-issue-and-ad-size",
+      "list-media-orders-and-see-an-orders-details"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ checks the available ad space for an issue and ad size, it asks you to approve the check; the check reserves no space."
+    ]
+  },
+  {
+    "id": "R-15-04",
+    "title": "Book an advertising order after approval",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#book-an-advertising-order-after-approval",
+    "type": "Review then change",
+    "for": "Advertising sales, Finance team",
+    "ask": "\"Please prepare an ad order for [advertiser] in [publication/issue] for [placement/size] at [rate/discount]. Check advertiser record, inventory, rate card, billing details, sales rep, production due date, and conflicts. Show the order summary and required confirmation before booking.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "check-you-have-everything-needed-to-take-a-media-order",
+      "see-media-assets-issue-dates-ad-sizes-and-rate-cards",
+      "check-available-ad-space-for-an-issue-and-ad-size",
+      "create-a-media-order",
+      "add-an-adjustment-to-a-media-order",
+      "list-media-orders-and-see-an-orders-details"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ checks the available ad space for an issue and ad size, it asks you to approve the check; the check reserves no space.",
+      "Before AgentZ changes advertising setup, creates, changes or removes media orders, uploads creative files or attaches signed documents, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-15-05",
+    "title": "Review an advertiser account and current orders",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#review-an-advertiser-account-and-current-orders",
+    "type": "Look up",
+    "for": "Advertising sales, Finance team",
+    "ask": "\"Please prepare an advertiser account brief for [advertiser]. Include order history, current bookings, outstanding balances, production status, contacts, sales rep, recent communications if visible, and renewal or upsell opportunities. Do not change orders.\"",
+    "tasks": [
+      "find-a-contact-by-name-email-address-or-imis-id",
+      "see-the-full-picture-of-an-organisation-and-its-contacts",
+      "list-media-orders-and-see-an-orders-details",
+      "see-a-contacts-subscriptions-invoices-payments-and-balance",
+      "see-a-contacts-communication-preferences-and-communications-received",
+      "see-a-contacts-activity-and-interactions"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-15-06",
+    "title": "Report advertising revenue by publication",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#report-advertising-revenue-by-publication",
+    "type": "Multi-step plan",
+    "for": "Advertising team, Finance team, Leadership team",
+    "ask": "\"Please prepare advertising revenue posture for [period]. Group orders by publication, issue, placement, advertiser, sales rep, booked amount, invoiced amount, paid amount, and outstanding balance. Explain source and exclusions before creating any reusable report.\"",
+    "tasks": [
+      "see-an-overview-of-your-advertising-setup-and-orders",
+      "list-media-orders-and-see-an-orders-details",
+      "see-which-fields-a-data-source-offers-before-building-a-query",
+      "build-a-new-iqa-query-from-a-description",
+      "run-a-saved-query-and-see-its-rows"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ creates, copies, changes, moves or deletes a query, it shows you a preview of the query and who will be able to run it, and asks you to approve it.",
+      "If a query would show personal details to anyone outside your staff, such as people signed in to your website or the public, AgentZ tells you what it would show and to whom, and asks you to approve that first."
+    ]
+  },
+  {
+    "id": "R-15-07",
+    "title": "Review or update sales rep and territory assignment",
+    "collection": "Advertising and publishing recipes",
+    "link": "/docs/recipes/advertising-and-publishing-recipes/#review-or-update-sales-rep-and-territory-assignment",
+    "type": "Review then change",
+    "for": "Advertising manager, Sales operations",
+    "ask": "\"Please review sales assignment for [advertiser/order/territory]. Show current rep, territory, order history, open opportunities or bookings, commission/reporting impact if visible, and the proposed change to [new rep/territory]. Wait for approval before updating records.\"",
+    "tasks": [
+      "see-an-overview-of-your-advertising-setup-and-orders",
+      "list-media-orders-and-see-an-orders-details",
+      "see-who-changed-advertising-setup-or-a-media-order",
+      "change-a-media-order-such-as-its-rate-card-or-size-and-reprice-it",
+      "change-a-media-asset-ad-size-rate-card-sales-rep-or-territory"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ changes advertising setup, creates, changes or removes media orders, uploads creative files or attaches signed documents, it asks you to approve it."
+    ]
+  },
+  {
+    "id": "R-16-01",
+    "title": "Review the current AgentZ brand guidance",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#review-the-current-agentz-brand-guidance",
+    "type": "Look up",
+    "for": "Brand owner, Digital team",
+    "ask": "\"Please review our current AgentZ brand guidance. Summarise colours, typography, logo or image guidance, spacing or component guidance, recent generated assets using it, and any gaps that make pages or emails inconsistent. Do not change the brand settings.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "see-which-brand-materials-are-still-missing",
+      "list-your-design-sets-for-microsites-and-sub-brands",
+      "see-which-kinds-of-content-agentz-applies-your-brand-to",
+      "find-content-agentz-made-that-shows-an-older-or-another-sites-brand"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-16-02",
+    "title": "Set or refresh brand colours, fonts, and guidance",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#set-or-refresh-brand-colours-fonts-and-guidance",
+    "type": "Review then change",
+    "for": "Brand owner, Digital team",
+    "ask": "\"Please prepare an update to our AgentZ brand guidance using [brand colours/fonts/guidelines]. Show the proposed brand settings, accessibility contrast, example buttons/cards/headings, and which future pages or emails will use them. Wait for approval before saving the brand update.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "turn-a-pattern-from-your-brands-examples-into-page-markup",
+      "see-which-kinds-of-content-agentz-applies-your-brand-to",
+      "change-your-brand-colours-fonts-logo-or-writing-style"
+    ],
+    "kinds": [
+      "Read",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ updates or resets a design set, it shows you a preview and asks you to approve it, and it tells you about any colour it adjusted."
+    ]
+  },
+  {
+    "id": "R-16-03",
+    "title": "Generate a branded portal page or dashboard",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#generate-a-branded-portal-page-or-dashboard",
+    "type": "Multi-step plan",
+    "for": "Digital team, Department owner",
+    "ask": "\"Please design a branded [portal page/dashboard] for [purpose/audience] using our AgentZ design system. Include layout, content sections, data sources if any, calls to action, accessibility notes, and iMIS page/report assets needed. Show the preview plan before creating anything.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "plan-the-parts-of-a-new-microsite-or-member-portal",
+      "plan-the-query-and-iparts-behind-a-page-that-shows-query-results",
+      "find-a-saved-query-and-see-whether-other-systems-and-websites-may-run-it",
+      "build-a-member-portal-microsite-or-campaign-pages-in-one-go",
+      "build-a-set-of-dashboard-pages-from-your-queries-and-charts",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-16-04",
+    "title": "Draft a branded email using the design system",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#draft-a-branded-email-using-the-design-system",
+    "type": "Guided handoff",
+    "for": "Communications team, Brand owner",
+    "ask": "\"Please draft a branded email for [campaign/process] using our AgentZ design system. Include subject, preview text, layout sections, button style, accessible colours, merge placeholders, and plain-text fallback notes. Show the draft and testing checklist; do not update or send yet.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "see-which-kinds-of-content-agentz-applies-your-brand-to",
+      "find-an-email-template-and-see-who-it-sends-to"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-16-05",
+    "title": "Audit whether generated assets use the brand system",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#audit-whether-generated-assets-use-the-brand-system",
+    "type": "Look up",
+    "for": "Brand owner, Digital team",
+    "ask": "\"Please audit generated pages, dashboards, and emails in [scope] for design-system use. Show which appear aligned, which use old colours or inconsistent styles, accessibility concerns, and a prioritised fix list. Do not change assets yet.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "find-content-agentz-made-that-shows-an-older-or-another-sites-brand",
+      "browse-your-content-folders-and-pages",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member",
+      "find-an-email-template-and-see-who-it-sends-to"
+    ],
+    "kinds": [
+      "Read"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-16-06",
+    "title": "Create a design exhibit for a portal page",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#create-a-design-exhibit-for-a-portal-page",
+    "type": "Guided handoff",
+    "for": "Brand owner, Digital team",
+    "ask": "\"Please create a design exhibit for [brand/page family]: colour palette, type scale, buttons, cards, forms, alert states, and example content blocks. Explain how it should be placed on [portal/page] as an iPart or content section. Show the exhibit before placement.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "turn-a-pattern-from-your-brands-examples-into-page-markup",
+      "browse-your-content-folders-and-pages",
+      "see-the-iparts-on-a-page-and-their-settings",
+      "add-an-ipart-such-as-a-query-list-chart-or-panel-to-a-page"
+    ],
+    "kinds": [
+      "Read",
+      "Create"
+    ],
+    "money": false,
+    "approvals": []
+  },
+  {
+    "id": "R-16-07",
+    "title": "Plan a microsite or sub-brand refresh",
+    "collection": "Branding and AgentZ Design recipes",
+    "link": "/docs/recipes/branding-and-agentz-design-recipes/#plan-a-microsite-or-sub-brand-refresh",
+    "type": "Multi-step plan",
+    "for": "Brand owner, Digital team, Marketing team",
+    "ask": "\"Please plan a sub-brand refresh for [microsite/campaign]. Start from the main design system, then propose child colours, typography rules, page patterns, content tone, affected pages/emails, and migration steps. Show the plan and risks before changing any assets.\"",
+    "tasks": [
+      "see-your-design-set-and-where-each-setting-came-from",
+      "list-your-design-sets-for-microsites-and-sub-brands",
+      "see-a-profile-of-your-sites-folders-menus-layouts-and-themes",
+      "find-content-agentz-made-that-shows-an-older-or-another-sites-brand",
+      "create-a-design-set-for-a-microsite-or-sub-brand",
+      "re-apply-your-current-brand-to-content-agentz-made-earlier",
+      "check-how-a-page-displays-for-staff-visitors-or-a-member"
+    ],
+    "kinds": [
+      "Read",
+      "Create",
+      "Update"
+    ],
+    "money": false,
+    "approvals": [
+      "Before AgentZ updates or resets a design set, it shows you a preview and asks you to approve it, and it tells you about any colour it adjusted.",
+      "Before AgentZ re-applies your brand to content it made earlier, it shows you each change and asks you to approve it."
+    ]
+  }
+]

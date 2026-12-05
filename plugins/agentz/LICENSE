@@ -1,0 +1,67 @@
+iFINITY AgentZ plugin
+Copyright (c) 2026 IFINITY LIMITED. All rights reserved.
+
+This software is proprietary software owned by IFINITY LIMITED, a company
+registered in England and Wales with company number 02755596. It is not
+open-source software, and it is not licensed under the MIT Licence or any
+other open-source licence.
+
+"The software" means everything in this package or repository, including its
+code, bundles, skills, agents, hooks, commands, manifests, runtimes, templates
+and documentation, except the third-party material described below.
+
+1. Use only under a licence from IFINITY LIMITED
+
+   You may install and use the software only under a valid written licence,
+   order, contract or entitlement from IFINITY LIMITED, or from a reseller that
+   IFINITY LIMITED has authorised, and only as that agreement allows.
+
+2. Restrictions
+
+   Except as that agreement expressly allows, you must not:
+
+   (a) copy, modify, adapt, translate or create derivative works of the
+       software or any part of it;
+   (b) distribute, publish, sell, rent, lend, sublicense or otherwise make the
+       software or any part of it available to any other person;
+   (c) reverse engineer, decompile or disassemble the software; or
+   (d) use the software or any part of it to design, build or train a product
+       or service that competes with AgentZ.
+
+3. Rights that the law gives you
+
+   Nothing in this notice restricts an act that a lawful user of the software
+   may do under section 50A (back-up copies), 50B (decompilation) or 50BA
+   (observing, studying and testing) of the Copyright, Designs and Patents Act
+   1988, which section 296A of that Act protects from contract terms, or any
+   other act that applicable law does not allow a contract to prevent.
+
+4. Text and data mining
+
+   IFINITY LIMITED expressly reserves the use of the software, and of any part
+   of it, for text and data mining, including to train or improve artificial
+   intelligence models, under Article 4(3) of Directive (EU) 2019/790 and every
+   law that implements it.
+
+5. Public availability is not a licence
+
+   The fact that the software can be read or downloaded from a public
+   repository or marketplace does not grant any licence or other right in it.
+
+6. Third-party material
+
+   Third-party software, fonts and other material included in this package
+   remain subject to their own licences, as stated with that material. Nothing
+   in this notice limits the rights those licences give.
+
+7. Trade marks
+
+   AgentZ and the AgentZ logo are owned by IFINITY LIMITED. iMIS is a
+   registered trade mark of Advanced Solutions International, Inc. All other
+   trade marks belong to their respective owners.
+
+8. Law
+
+   This notice is governed by the law of England and Wales.
+
+To ask for AgentZ licence terms, use https://ifinityagentz.co.uk/buy
